@@ -3,7 +3,7 @@
   "metadata": {
     "source": "AusPASS FDSN station service",
     "category": "nodal_shortperiod",
-    "fetched": "2026-11-23T18:50:13Z"
+    "fetched": "2026-11-30T19:48:05Z"
   },
   "features": [
     {
@@ -14923,6 +14923,586 @@
         "coordinates": [
           148.99694,
           -35.31862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN01",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 665.8,
+        "startTime": "2026-11-25T00:50:34",
+        "endTime": "2026-11-25T01:19:21.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99690605566664,
+          -35.31915816666666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN02",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 669.1333333333333,
+        "startTime": "2026-11-25T01:54:58",
+        "endTime": "2026-11-25T02:19:45.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.9966695,
+          -35.319192666666666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN03",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 675.7,
+        "startTime": "2026-11-25T02:01:50",
+        "endTime": "2026-11-25T02:21:01.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.9964375,
+          -35.31915475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN04",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 668.8,
+        "startTime": "2026-11-25T00:50:34",
+        "endTime": "2026-11-25T01:19:21.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99689133333334,
+          -35.319101222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN05",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 669.5666666666666,
+        "startTime": "2026-11-25T01:55:18",
+        "endTime": "2026-11-25T02:20:05.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99658272233333,
+          -35.31914883366667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN06",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 670.8666666666667,
+        "startTime": "2026-11-25T00:49:54",
+        "endTime": "2026-11-25T01:21:05.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99685849966667,
+          -35.31895505566667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN07",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 672.6333333333333,
+        "startTime": "2026-11-25T01:54:46",
+        "endTime": "2026-11-25T02:19:33.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99664055533333,
+          -35.31912494433333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN08",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 674.1333333333333,
+        "startTime": "2026-11-25T01:55:34",
+        "endTime": "2026-11-25T02:19:33.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99661261100002,
+          -35.31916916666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN09",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 670.6333333333333,
+        "startTime": "2026-11-25T00:50:02",
+        "endTime": "2026-11-25T01:21:13.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99686416666665,
+          -35.31897633333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN10",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 672.7,
+        "startTime": "2026-11-25T01:54:18",
+        "endTime": "2026-11-25T02:19:05.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99664822233333,
+          -35.319036055666665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN11",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 665.4666666666667,
+        "startTime": "2026-11-25T00:50:22",
+        "endTime": "2026-11-25T01:19:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99689633333332,
+          -35.31913005566667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN12",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 668.3333333333334,
+        "startTime": "2026-11-25T01:54:18",
+        "endTime": "2026-11-25T02:19:05.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99662416666666,
+          -35.31905105533334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN13",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 671.0666666666667,
+        "startTime": "2026-11-25T00:50:18",
+        "endTime": "2026-11-25T01:20:41.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99687244466665,
+          -35.319023388666665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN14",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 674.75,
+        "startTime": "2026-11-25T02:04:06",
+        "endTime": "2026-11-25T02:22:29.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.9964373335,
+          -35.3190995835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN15",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 666.2333333333333,
+        "startTime": "2026-11-25T00:50:58",
+        "endTime": "2026-11-25T01:18:57.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99691083366667,
+          -35.31919005566667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN16",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 668.3,
+        "startTime": "2026-11-25T01:54:26",
+        "endTime": "2026-11-25T02:19:13.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99659372233333,
+          -35.31907533333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN17",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 670.05,
+        "startTime": "2026-11-25T02:00:58",
+        "endTime": "2026-11-25T02:20:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.9965456665,
+          -35.319130666999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN18",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 671.2666666666668,
+        "startTime": "2026-11-25T00:50:14",
+        "endTime": "2026-11-25T01:20:37.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99686988866668,
+          -35.319000278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN19",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 674.55,
+        "startTime": "2026-11-25T02:04:42",
+        "endTime": "2026-11-25T02:22:17.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.996475583,
+          -35.3190620835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN20",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 675.9,
+        "startTime": "2026-11-25T02:02:26",
+        "endTime": "2026-11-25T02:20:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99639975,
+          -35.319169667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN21",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 665.6333333333333,
+        "startTime": "2026-11-25T00:50:34",
+        "endTime": "2026-11-25T01:20:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99688333333333,
+          -35.319065388666665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN22",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 668.8333333333334,
+        "startTime": "2026-11-25T01:55:10",
+        "endTime": "2026-11-25T02:19:57.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.996637,
+          -35.319176166666665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN23",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 664.9333333333333,
+        "startTime": "2026-11-25T00:50:42",
+        "endTime": "2026-11-25T01:20:17.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99687861133336,
+          -35.319038166666665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN24",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 669.55,
+        "startTime": "2026-11-25T01:56:58",
+        "endTime": "2026-11-25T02:20:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.9965441665,
+          -35.3192078335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN25",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 674.35,
+        "startTime": "2026-11-25T02:01:18",
+        "endTime": "2026-11-25T02:21:17.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.9965146665,
+          -35.31914175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN26",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 675.0,
+        "startTime": "2026-11-25T02:01:14",
+        "endTime": "2026-11-25T02:21:13.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.996471417,
+          -35.319148667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN27",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 672.6,
+        "startTime": "2026-11-25T00:52:30",
+        "endTime": "2026-11-25T01:18:53.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99691394433333,
+          -35.319221333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN28",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 673.6,
+        "startTime": "2026-11-25T01:54:02",
+        "endTime": "2026-11-25T02:18:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99657288900002,
+          -35.319104444333334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "STN29",
+        "network": "5E",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 667.7333333333333,
+        "startTime": "2026-11-25T00:49:54",
+        "endTime": "2026-11-25T01:21:05.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.99685733333334,
+          -35.318929055666665
         ]
       }
     },
