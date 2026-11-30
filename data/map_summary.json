@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-23T03:58:31Z",
+  "generated": "2026-11-30T04:36:16Z",
   "methodology": "merged, TSG-first; see scripts/nvcl/METHODOLOGY.md",
-  "harvest_as_of": "2026-11-23",
+  "harvest_as_of": "2026-11-30",
   "total_boreholes": 6713,
   "total_km": 1924.7,
   "spectra_measured": 257814035,
@@ -12,7 +12,7 @@
       "boreholes": 5,
       "km": 0.2,
       "status": "participating",
-      "fetched": "2026-11-23",
+      "fetched": "2026-11-30",
       "spectra_measured": 27089
     },
     {
@@ -20,14 +20,14 @@
       "boreholes": 1321,
       "km": 291.6,
       "status": "participating",
-      "fetched": "2026-11-23",
+      "fetched": "2026-11-30",
       "spectra_measured": 37159599
     },
     {
       "state": "NT",
       "boreholes": 612,
       "km": 189.5,
-      "status": "participating",
+      "status": "cached",
       "fetched": "2026-11-23",
       "spectra_measured": 24978705
     },
@@ -44,7 +44,7 @@
       "boreholes": 1833,
       "km": 431.1,
       "status": "participating",
-      "fetched": "2026-11-23",
+      "fetched": "2026-11-30",
       "spectra_measured": 56585897
     },
     {
@@ -59,7 +59,7 @@
       "state": "VIC",
       "boreholes": 29,
       "km": 6,
-      "status": "participating",
+      "status": "carried",
       "fetched": "2026-11-23",
       "spectra_measured": 0
     },
@@ -68,7 +68,7 @@
       "boreholes": 1899,
       "km": 678,
       "status": "participating",
-      "fetched": "2026-11-23",
+      "fetched": "2026-11-30",
       "spectra_measured": 89528769
     }
   ],
@@ -77,14 +77,16 @@
     "latest": "2026-11"
   },
   "month_sources": {
-    "tsg": 4373,
-    "api": 1332,
+    "tsg": 3733,
+    "api": 1331,
     "none": 0,
-    "carried": 1008
+    "carried": 1649
   },
   "stale_states": [
+    "NT",
     "QLD",
-    "TAS"
+    "TAS",
+    "VIC"
   ],
   "provisional_holes": {
     "total": 7,
@@ -100,10 +102,11 @@
       }
     },
     "unplaced": {
-      "NT": 2,
+      "NT": 1,
       "QLD": 5,
       "SA": 4,
-      "TAS": 17
+      "TAS": 17,
+      "VIC": 39
     }
   }
 }

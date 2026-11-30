@@ -1,28 +1,28 @@
 {
- "as_of": "2026-11-23",
+ "as_of": "2026-11-30",
  "method": "merged-v1.2",
  "source": "scripts/nvcl/harvest.js - live harvest of all public NVCL node services (see scripts/nvcl/METHODOLOGY.md)",
  "summary": {
-  "total_datasets": 6866,
-  "total_boreholes_with_data": 6706,
-  "total_scanned_km": 1919.82,
+  "total_datasets": 6827,
+  "total_boreholes_with_data": 6677,
+  "total_scanned_km": 1913.86,
   "total_scanned_km_note": "alias of unique_scanned_km (union of per-dataset scan intervals per borehole)",
-  "unique_scanned_km": 1919.82,
-  "api_measured_km": 311.35,
-  "tsg_measured_km": 1283.51,
-  "tsg_measured_boreholes": 4341,
+  "unique_scanned_km": 1913.86,
+  "api_measured_km": 307.09,
+  "tsg_measured_km": 1092.3,
+  "tsg_measured_boreholes": 3707,
   "tsg_source": "NCI THREDDS TSG (10.25914/bztg-rg43)",
-  "total_scan_km": 1935.77,
-  "mirror_only_km": 9.89,
-  "mirror_only_archives": 38,
-  "mirror_only_boreholes": 45,
+  "total_scan_km": 1929.8,
+  "mirror_only_km": 18.14,
+  "mirror_only_archives": 78,
+  "mirror_only_boreholes": 74,
   "evidenced_boreholes": 6751,
   "provisional_holes": 7,
-  "provisional_unplaced": 28,
+  "provisional_unplaced": 66,
   "provisional_by_state": {
    "NT": {
     "placed": 0,
-    "unplaced": 2,
+    "unplaced": 1,
     "reason": null
    },
    "QLD": {
@@ -39,23 +39,28 @@
     "placed": 1,
     "unplaced": 17,
     "reason": "node_unreachable"
+   },
+   "VIC": {
+    "placed": 0,
+    "unplaced": 39,
+    "reason": null
    }
   },
-  "national_measured_km": 1929.71,
+  "national_measured_km": 1932,
   "estimated_km": 4.74,
   "estimated_boreholes": 57,
-  "combined_estimate_km": 1934.45,
-  "dates_from_tsg": 4456,
-  "dates_from_api": 1338,
-  "dates_from_tsg_pct": 76.9,
+  "combined_estimate_km": 1936.74,
+  "dates_from_tsg": 3842,
+  "dates_from_api": 1337,
+  "dates_from_tsg_pct": 74.2,
   "tsg_cache": {
    "path": "data/nvcl/tsg-cache.jsonl",
    "rows": 5586,
-   "matched_rows": 5574,
-   "unmatched_rows": 12,
+   "matched_rows": 5542,
+   "unmatched_rows": 44,
    "gone_rows": 108,
    "uuid_twin_rows": 4,
-   "match_rate_pct": 99.8,
+   "match_rate_pct": 99.2,
    "states_cached": [
     "NT",
     "QLD",
@@ -65,10 +70,10 @@
     "WA"
    ]
   },
-  "interval_unrecorded_datasets": 113,
-  "interval_clamped_datasets": 113,
-  "total_borehole_drilled_km": 2125.21,
-  "datasets_with_instrument_data": 5497,
+  "interval_unrecorded_datasets": 111,
+  "interval_clamped_datasets": 111,
+  "total_borehole_drilled_km": 1874.94,
+  "datasets_with_instrument_data": 4900,
   "participating_nodes": [
    "CSIRO",
    "NSW",
@@ -76,23 +81,24 @@
    "QLD",
    "SA",
    "TAS",
-   "VIC",
    "WA"
   ],
-  "participating_node_count": 8,
-  "non_participating_jurisdictions": [],
+  "participating_node_count": 7,
+  "non_participating_jurisdictions": [
+   "VIC"
+  ],
   "non_participating_borehole_count": 0,
   "date_range": {
    "earliest_scan": "2003-09-30",
    "latest_scan": "2026-11-12"
   },
   "rescan_stats": {
-   "boreholes_with_multiple_scans": 66,
+   "boreholes_with_multiple_scans": 63,
    "max_scans_one_borehole": 3
   },
   "tir_stats": {
-   "tir_datasets": 5227,
-   "tir_pct_of_total": 76.1
+   "tir_datasets": 4646,
+   "tir_pct_of_total": 68.1
   }
  },
  "states": [
@@ -119,10 +125,10 @@
    "dates_from_api_scandate": 0,
    "dates_from_api_createddate": 5,
    "latest_dataset_date": "2026-08-16",
-   "days_since_latest": 99,
+   "days_since_latest": 106,
    "datasets_last_12mo": 5,
    "km_scanned_last_12mo": 0.22,
-   "measured_as_of": "2026-11-23",
+   "measured_as_of": "2026-11-30",
    "provisional_holes": 0,
    "provisional_reason": null,
    "provisional_unplaced": 0
@@ -150,19 +156,19 @@
    "dates_from_api_scandate": 0,
    "dates_from_api_createddate": 1327,
    "latest_dataset_date": "2026-11-12",
-   "days_since_latest": 11,
+   "days_since_latest": 18,
    "datasets_last_12mo": 135,
    "km_scanned_last_12mo": 23.56,
-   "measured_as_of": "2026-11-23",
+   "measured_as_of": "2026-11-30",
    "provisional_holes": 0,
    "provisional_reason": null,
    "provisional_unplaced": 0
   },
   {
    "state": "NT",
-   "status": "participating",
-   "coords_as_of": null,
-   "coords_from_cache": false,
+   "status": "cached",
+   "coords_as_of": "2026-11-23",
+   "coords_from_cache": true,
    "wfs_registered_boreholes": 718,
    "total_datasets": 616,
    "total_boreholes_with_data": 612,
@@ -187,7 +193,7 @@
    "measured_as_of": "2026-11-23",
    "provisional_holes": 0,
    "provisional_reason": null,
-   "provisional_unplaced": 2,
+   "provisional_unplaced": 1,
    "tsg_source": "NCI THREDDS TSG (10.25914/bztg-rg43)",
    "mirror_archives": 616,
    "mirror_unsurfaced": 4,
@@ -221,12 +227,13 @@
      "id": 7
     }
    },
-   "tsg_match_rate_pct": 98.9
+   "tsg_match_rate_pct": 98.9,
+   "note": "Node did not answer this run. Boreholes are drawn from cached coordinates and the figures are those last measured on 2026-11-23. Carried forward rather than reported as zero."
   },
   {
    "state": "QLD",
    "status": "degraded",
-   "coords_as_of": "2026-11-23",
+   "coords_as_of": "2026-11-30",
    "coords_from_cache": false,
    "wfs_registered_boreholes": 587,
    "total_datasets": 538,
@@ -278,7 +285,7 @@
     }
    },
    "tsg_match_rate_pct": 96,
-   "note": "This node served its borehole list but its dataset service failed most queries, so the figures are those last measured on 2026-11-16. Coordinates are current; the measurements are not."
+   "note": "This node served its borehole list but its dataset service failed most queries, so the figures are those last measured on 2026-11-23. Coordinates are current; the measurements are not."
   },
   {
    "state": "SA",
@@ -303,10 +310,10 @@
    "dates_from_api_scandate": 0,
    "dates_from_api_createddate": 0,
    "latest_dataset_date": "2025-11-04",
-   "days_since_latest": 384,
+   "days_since_latest": 391,
    "datasets_last_12mo": 0,
    "km_scanned_last_12mo": 0,
-   "measured_as_of": "2026-11-23",
+   "measured_as_of": "2026-11-30",
    "provisional_holes": 1,
    "provisional_reason": "orphan",
    "provisional_unplaced": 4,
@@ -317,8 +324,8 @@
    "tsg_cache_rows": 1843,
    "tsg_cache_rows_gone": 36,
    "tsg_only_boreholes": 4,
-   "mirror_only_km": 2.51,
-   "mirror_only_archives": 4,
+   "mirror_only_km": 4.79,
+   "mirror_only_archives": 5,
    "mirror_only_boreholes": 5,
    "evidenced_boreholes": 1837,
    "tsg_cache_rows_matched": 1838,
@@ -327,13 +334,13 @@
    "tsg_match_tiers": {
     "archives": {
      "uuid": 1821,
-     "id": 12,
-     "drillhole": 5
+     "id": 11,
+     "drillhole": 6
     },
     "boreholes": {
      "uuid": 1816,
-     "id": 11,
-     "drillhole": 5
+     "id": 10,
+     "drillhole": 6
     }
    },
    "tsg_match_rate_pct": 99.7
@@ -393,22 +400,22 @@
     }
    },
    "tsg_match_rate_pct": 96.6,
-   "note": "Node did not answer this run. Boreholes are drawn from cached coordinates and the figures are those last measured on 2026-11-16. Carried forward rather than reported as zero."
+   "note": "Node did not answer this run. Boreholes are drawn from cached coordinates and the figures are those last measured on 2026-11-23. Carried forward rather than reported as zero."
   },
   {
    "state": "VIC",
-   "status": "participating",
+   "status": "non_participating",
    "coords_as_of": null,
    "coords_from_cache": false,
-   "wfs_registered_boreholes": 29,
-   "total_datasets": 39,
-   "total_boreholes_with_data": 29,
-   "total_km_scanned": 5.97,
-   "unique_scanned_km": 5.97,
+   "wfs_registered_boreholes": 0,
+   "total_datasets": 0,
+   "total_boreholes_with_data": 0,
+   "total_km_scanned": 0,
+   "unique_scanned_km": 0,
    "api_measured_km": 0,
-   "tsg_measured_km": 5.97,
-   "tsg_measured_boreholes": 29,
-   "total_scan_km": 5.97,
+   "tsg_measured_km": 0,
+   "tsg_measured_boreholes": 0,
+   "total_scan_km": 0,
    "estimated_km": 0,
    "estimated_boreholes": 0,
    "interval_unrecorded": 0,
@@ -421,35 +428,29 @@
    "days_since_latest": null,
    "datasets_last_12mo": 0,
    "km_scanned_last_12mo": 0,
-   "measured_as_of": "2026-11-23",
+   "measured_as_of": "2026-11-30",
    "provisional_holes": 0,
    "provisional_reason": null,
-   "provisional_unplaced": 0,
-   "tsg_source": "NCI THREDDS TSG (10.25914/bztg-rg43)",
+   "provisional_unplaced": 39,
    "mirror_archives": 39,
-   "mirror_unsurfaced": 10,
-   "mirror_note": "10 archive(s) on the AuScope NCI mirror beyond the 29 borehole(s) this node surfaces as having data. Scanned core the state service does not advertise is still scanned core.",
+   "mirror_unsurfaced": 39,
+   "mirror_note": "39 archive(s) on the AuScope NCI mirror beyond the 0 borehole(s) this node surfaces as having data. Scanned core the state service does not advertise is still scanned core.",
+   "note": "No HyLogger node. Boreholes flagged here may have been scanned at another node.",
    "tsg_cache_rows": 39,
    "tsg_cache_rows_gone": 0,
-   "tsg_only_boreholes": 29,
-   "mirror_only_km": 0,
-   "mirror_only_archives": 0,
-   "mirror_only_boreholes": 0,
+   "tsg_only_boreholes": 0,
+   "mirror_only_km": 5.97,
+   "mirror_only_archives": 39,
+   "mirror_only_boreholes": 29,
    "evidenced_boreholes": 29,
-   "tsg_cache_rows_matched": 39,
-   "tsg_cache_rows_unmatched": 0,
-   "tsg_matched_boreholes": 29,
+   "tsg_cache_rows_matched": 0,
+   "tsg_cache_rows_unmatched": 39,
+   "tsg_matched_boreholes": 0,
    "tsg_match_tiers": {
-    "archives": {
-     "num": 26,
-     "local-name": 13
-    },
-    "boreholes": {
-     "num": 16,
-     "local-name": 13
-    }
+    "archives": {},
+    "boreholes": {}
    },
-   "tsg_match_rate_pct": 100
+   "tsg_match_rate_pct": 0
   },
   {
    "state": "WA",
@@ -462,7 +463,7 @@
    "total_km_scanned": 678.04,
    "unique_scanned_km": 678.04,
    "api_measured_km": 12.38,
-   "tsg_measured_km": 665.67,
+   "tsg_measured_km": 665.66,
    "tsg_measured_boreholes": 1881,
    "total_scan_km": 689.41,
    "estimated_km": 1.22,
@@ -474,10 +475,10 @@
    "dates_from_api_scandate": 0,
    "dates_from_api_createddate": 5,
    "latest_dataset_date": "2026-11-11",
-   "days_since_latest": 12,
+   "days_since_latest": 19,
    "datasets_last_12mo": 11,
    "km_scanned_last_12mo": 3.24,
-   "measured_as_of": "2026-11-23",
+   "measured_as_of": "2026-11-30",
    "provisional_holes": 0,
    "provisional_reason": null,
    "provisional_unplaced": 0,
@@ -497,15 +498,15 @@
    "tsg_matched_boreholes": 1897,
    "tsg_match_tiers": {
     "archives": {
-     "uuid": 1996,
+     "uuid": 1999,
      "drillhole": 1,
-     "id": 14,
+     "id": 11,
      "name": 1
     },
     "boreholes": {
-     "uuid": 1887,
+     "uuid": 1890,
      "drillhole": 1,
-     "id": 9
+     "id": 6
     }
    },
    "tsg_match_rate_pct": 100
@@ -561,10 +562,10 @@
    "hits_url": "https://geossdi.dmp.wa.gov.au/services/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=gsmlp:BoreholeView&resultType=hits&CQL_FILTER=nvclCollection=%27true%27"
   }
  },
- "harvested_at": "2026-11-23T02:29:00Z",
- "harvest_seconds": 5370,
+ "harvested_at": "2026-11-30T03:36:44Z",
+ "harvest_seconds": 3571,
  "detail": {
   "path": "data/nvcl/boreholes-detail.jsonl",
-  "rows": 7118
+  "rows": 7090
  }
 }
