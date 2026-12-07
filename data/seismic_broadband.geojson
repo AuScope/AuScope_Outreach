@@ -3,7 +3,7 @@
   "metadata": {
     "source": "AusPASS FDSN station service",
     "category": "seismic_broadband",
-    "fetched": "2026-11-30T19:48:05Z"
+    "fetched": "2026-12-07T20:19:44Z"
   },
   "features": [
     {
@@ -19589,6 +19589,46 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "DMLA",
+        "network": "8G",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 200.0,
+        "elevation": 1520.0,
+        "startTime": "2024-11-05T06:10:00",
+        "endTime": "2027-12-31T23:59:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.75905,
+          -71.82734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "DMLB",
+        "network": "8G",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 200.0,
+        "elevation": 1610.0,
+        "startTime": "2024-11-05T06:10:00",
+        "endTime": "2027-12-31T23:59:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.35007,
+          -71.82776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "HPS01",
         "network": "8K",
         "channel": "HHZ",
@@ -20163,6 +20203,326 @@
         "coordinates": [
           116.6102,
           -24.2133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "BARR",
+        "network": "8T",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 1229.0,
+        "startTime": "2024-02-01T00:00:00",
+        "endTime": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.17536,
+          -67.1443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "CPJN",
+        "network": "8T",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 127.0,
+        "startTime": "2023-12-26T00:00:00",
+        "endTime": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.40726,
+          -66.6569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "DENE",
+        "network": "8T",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 862.0,
+        "startTime": "2024-02-01T00:00:00",
+        "endTime": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.61223,
+          -67.2202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "DENS",
+        "network": "8T",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 1087.0,
+        "startTime": "2024-02-01T00:00:00",
+        "endTime": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.61095,
+          -67.4245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "DMT5",
+        "network": "8T",
+        "channel": "CHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 250.0,
+        "elevation": 1802.0,
+        "startTime": "2023-12-29T00:00:00",
+        "endTime": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4687,
+          -67.9074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "DMT6",
+        "network": "8T",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 1863.0,
+        "startTime": "2023-12-29T00:00:00",
+        "endTime": "2024-12-31T00:00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.9497,
+          -67.7877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "DMT7",
+        "network": "8T",
+        "channel": "CHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 250.0,
+        "elevation": 1794.0,
+        "startTime": "2023-12-30T00:00:00",
+        "endTime": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.4306,
+          -67.1994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "GRA2",
+        "network": "8T",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 70.0,
+        "startTime": "2025-01-01T00:00:00",
+        "endTime": "2025-01-31T00:00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5337,
+          -66.4216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "GRAC",
+        "network": "8T",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 60.0,
+        "startTime": "2023-12-23T00:00:00",
+        "endTime": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.537,
+          -66.4216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "HARR",
+        "network": "8T",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 108.0,
+        "startTime": "2023-12-20T00:00:00",
+        "endTime": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.08911,
+          -66.7333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "HOAD",
+        "network": "8T",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 23.0,
+        "startTime": "2024-01-02T00:00:00",
+        "endTime": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.9374,
+          -66.4991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "INTM",
+        "network": "8T",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 146.0,
+        "startTime": "2023-12-27T00:00:00",
+        "endTime": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5512,
+          -66.4736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "KENN",
+        "network": "8T",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 1145.0,
+        "startTime": "2024-02-01T00:00:00",
+        "endTime": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.14418,
+          -67.2208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "MITR",
+        "network": "8T",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 142.0,
+        "startTime": "2023-12-20T00:00:00",
+        "endTime": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.88307,
+          -66.519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "SIMN",
+        "network": "8T",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 186.0,
+        "startTime": "2023-12-25T00:00:00",
+        "endTime": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.60332,
+          -66.6628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "TAYL",
+        "network": "8T",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 102.0,
+        "startTime": "2024-01-04T00:00:00",
+        "endTime": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.2748,
+          -66.1814
         ]
       }
     },
@@ -34876,7 +35236,7 @@
         "sampleRate": 100.0,
         "elevation": 429.0,
         "startTime": "2022-01-22T01:45:10.96",
-        "endTime": "2023-01-30T03:29:19.59"
+        "endTime": "2023-08-10T13:19:44.87"
       },
       "geometry": {
         "type": "Point",
@@ -35163,6 +35523,246 @@
         "coordinates": [
           110.618,
           -66.2982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "AB01",
+        "network": "ZB",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 3028.0,
+        "startTime": "2025-02-01T00:00:00",
+        "endTime": "2031-12-31T00:00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.78977,
+          -72.82757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "AB02",
+        "network": "ZB",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 2698.0,
+        "startTime": "2025-02-03T00:00:00",
+        "endTime": "2031-12-31T00:00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.1151,
+          -71.31803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "AB03",
+        "network": "ZB",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 100.0,
+        "elevation": 2225.0,
+        "startTime": "2025-02-05T00:00:00",
+        "endTime": "2031-12-31T00:00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.18532,
+          -69.81395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "BR01",
+        "network": "ZB",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 200.0,
+        "elevation": 75.0,
+        "startTime": "2024-12-07T00:00:00",
+        "endTime": "2031-12-31T00:00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.55014,
+          -66.477487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "BR02",
+        "network": "ZB",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 200.0,
+        "elevation": 34.0,
+        "startTime": "2024-12-07T00:00:00",
+        "endTime": "2031-12-31T00:00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.58391,
+          -66.490008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "BR03",
+        "network": "ZB",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 200.0,
+        "elevation": 45.0,
+        "startTime": "2024-12-08T00:00:00",
+        "endTime": "2031-12-31T00:00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.58269,
+          -66.499432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "BR04",
+        "network": "ZB",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 200.0,
+        "elevation": 39.0,
+        "startTime": "2024-12-08T00:00:00",
+        "endTime": "2031-12-31T00:00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.63704,
+          -66.506464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "HPT1",
+        "network": "ZB",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 200.0,
+        "elevation": 68.0,
+        "startTime": "2025-02-12T00:00:00",
+        "endTime": "2031-12-31T00:00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.68805,
+          -66.57902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "HPT2",
+        "network": "ZB",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 200.0,
+        "elevation": 77.0,
+        "startTime": "2025-02-12T00:00:00",
+        "endTime": "2031-12-31T00:00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.69543,
+          -66.581685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "V503",
+        "network": "ZB",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 200.0,
+        "elevation": 573.0,
+        "startTime": "2025-02-05T00:00:00",
+        "endTime": "2031-12-31T00:00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.054,
+          -67.139713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "V505",
+        "network": "ZB",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 200.0,
+        "elevation": 602.0,
+        "startTime": "2025-02-05T00:00:00",
+        "endTime": "2031-12-31T00:00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.26639,
+          -67.082898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "V509",
+        "network": "ZB",
+        "channel": "HHZ",
+        "sensor": "Nanometrics Trillium Compact PostHole 120s (BB)",
+        "sampleRate": 200.0,
+        "elevation": 828.0,
+        "startTime": "2025-02-03T00:00:00",
+        "endTime": "2031-12-31T00:00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.23118,
+          -67.153211
         ]
       }
     }
