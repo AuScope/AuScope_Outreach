@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T03:36:44Z",
+ "generated": "2026-12-07T04:18:32Z",
  "source": "scripts/nvcl/coords.js - TSG header lat lon against the WFS collar of the hole each archive joined",
  "rule": "a class/state pair is used for placement when the p95 distance to the WFS collar is at most 5000 m over at least 5 validated rows; with fewer, the class's national verdict, except mga_inferred, which needs validated rows of its own state",
  "classes_by_state": {
@@ -22,15 +22,15 @@
    "swapped:neighbour_median": 8
   },
   "SA": {
-   "decimal": 349,
-   "zeroed": 794,
-   "decimal_swapped": 120,
+   "decimal": 377,
+   "zeroed": 890,
+   "decimal_swapped": 154,
    "decimal_sign": 39,
    "unresolved:whole_degrees": 16,
-   "unread": 524
+   "unread": 366
   },
   "TAS": {
-   "zeroed": 482,
+   "zeroed": 506,
    "decimal": 22,
    "swapped:single_zone": 1
   },
@@ -38,10 +38,10 @@
    "unread": 39
   },
   "WA": {
-   "unread": 825,
-   "decimal": 995,
-   "zeroed": 177,
+   "decimal": 1114,
+   "zeroed": 230,
    "decimal_swapped": 3,
+   "unread": 655,
    "unresolved:3_zones_too_few_neighbours": 1,
    "decimal_sign": 2,
    "unresolved:degrees_outside_state": 2,
@@ -51,9 +51,9 @@
  },
  "validation": {
   "decimal/*": {
-   "n": 1611,
+   "n": 1756,
    "median_m": 2,
-   "p95_m": 200,
+   "p95_m": 100,
    "max_m": 1250214
   },
   "decimal/NT": {
@@ -69,7 +69,7 @@
    "max_m": 210
   },
   "decimal/SA": {
-   "n": 348,
+   "n": 376,
    "median_m": 3,
    "p95_m": 3,
    "max_m": 48839
@@ -81,9 +81,9 @@
    "max_m": 203
   },
   "decimal/WA": {
-   "n": 995,
+   "n": 1112,
    "median_m": 2,
-   "p95_m": 191,
+   "p95_m": 64,
    "max_m": 1250214
   },
   "decimal_sign/*": {
@@ -117,7 +117,7 @@
    "max_m": 45534
   },
   "decimal_swapped/*": {
-   "n": 124,
+   "n": 158,
    "median_m": 3,
    "p95_m": 3,
    "max_m": 34697
@@ -129,7 +129,7 @@
    "max_m": 1
   },
   "decimal_swapped/SA": {
-   "n": 120,
+   "n": 154,
    "median_m": 3,
    "p95_m": 3,
    "max_m": 1995
