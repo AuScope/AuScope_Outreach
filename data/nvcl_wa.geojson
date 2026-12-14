@@ -4,7 +4,7 @@
     "source": "NVCL WFS + NVCLDataServices + TSG headers on NCI THREDDS (10.25914/bztg-rg43)",
     "state": "wa",
     "stateLabel": "Western Australia",
-    "fetched": "2026-12-07T04:18:32Z"
+    "fetched": "2026-12-14T10:44:48Z"
   },
   "features": [
     {
@@ -49358,7 +49358,7 @@
         "drillDate": "2012-04-26",
         "datasetCreated": "2022-08-23",
         "firstSeen": "2026-03-26",
-        "scannedMetres": 355.09,
+        "scannedMetres": 588.6,
         "project": "Wattle Dam North",
         "owner": "GSWA",
         "state": "WA"
@@ -51258,7 +51258,7 @@
         "drillingMethod": "Diamond Core",
         "drillEndDate": "unknown",
         "purpose": null,
-        "instrument": "HyLogger 2-2",
+        "instrument": "HyLogger 3-2",
         "drillDate": null,
         "datasetCreated": "2015-08-10",
         "firstSeen": "2026-03-26",
@@ -51342,7 +51342,7 @@
         "drillingMethod": "Diamond Core",
         "drillEndDate": "unknown",
         "purpose": null,
-        "instrument": "HyLogger 2-2",
+        "instrument": "HyLogger 3-2",
         "drillDate": null,
         "datasetCreated": "2015-08-12",
         "firstSeen": "2026-03-26",
@@ -51370,7 +51370,7 @@
         "drillingMethod": "Diamond Core",
         "drillEndDate": "unknown",
         "purpose": null,
-        "instrument": "HyLogger 2-2",
+        "instrument": "HyLogger 3-2",
         "drillDate": null,
         "datasetCreated": "2015-08-13",
         "firstSeen": "2026-03-26",
@@ -52994,7 +52994,7 @@
         "drillingMethod": "Diamond Core",
         "drillEndDate": "unknown",
         "purpose": null,
-        "instrument": "HyLogger 2-2",
+        "instrument": "HyLogger 3-2",
         "drillDate": null,
         "datasetCreated": "2015-08-13",
         "firstSeen": "2026-03-26",

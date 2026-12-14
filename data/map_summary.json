@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-07T05:15:52Z",
+  "generated": "2026-12-14T11:49:45Z",
   "methodology": "merged, TSG-first; see scripts/nvcl/METHODOLOGY.md",
-  "harvest_as_of": "2026-12-07",
-  "total_boreholes": 6713,
-  "total_km": 1924.7,
-  "spectra_measured": 257814035,
+  "harvest_as_of": "2026-12-14",
+  "total_boreholes": 6714,
+  "total_km": 1925.1,
+  "spectra_measured": 257815320,
   "undated": 0,
   "by_state": [
     {
@@ -12,16 +12,16 @@
       "boreholes": 5,
       "km": 0.2,
       "status": "participating",
-      "fetched": "2026-12-07",
+      "fetched": "2026-12-14",
       "spectra_measured": 27089
     },
     {
       "state": "NSW",
-      "boreholes": 1321,
-      "km": 291.6,
+      "boreholes": 1322,
+      "km": 291.8,
       "status": "participating",
-      "fetched": "2026-12-07",
-      "spectra_measured": 37159599
+      "fetched": "2026-12-14",
+      "spectra_measured": 37160884
     },
     {
       "state": "NT",
@@ -44,7 +44,7 @@
       "boreholes": 1833,
       "km": 431.1,
       "status": "participating",
-      "fetched": "2026-12-07",
+      "fetched": "2026-12-14",
       "spectra_measured": 56585897
     },
     {
@@ -66,9 +66,9 @@
     {
       "state": "WA",
       "boreholes": 1899,
-      "km": 678,
+      "km": 678.3,
       "status": "participating",
-      "fetched": "2026-12-07",
+      "fetched": "2026-12-14",
       "spectra_measured": 89528769
     }
   ],
@@ -78,7 +78,7 @@
   },
   "month_sources": {
     "tsg": 3735,
-    "api": 1329,
+    "api": 1330,
     "none": 0,
     "carried": 1649
   },

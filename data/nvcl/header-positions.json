@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T04:18:32Z",
+ "generated": "2026-12-14T10:44:48Z",
  "source": "scripts/nvcl/coords.js - TSG header lat lon against the WFS collar of the hole each archive joined",
  "rule": "a class/state pair is used for placement when the p95 distance to the WFS collar is at most 5000 m over at least 5 validated rows; with fewer, the class's national verdict, except mga_inferred, which needs validated rows of its own state",
  "classes_by_state": {
@@ -22,12 +22,11 @@
    "swapped:neighbour_median": 8
   },
   "SA": {
-   "decimal": 377,
-   "zeroed": 890,
-   "decimal_swapped": 154,
+   "decimal": 455,
+   "zeroed": 1169,
+   "decimal_swapped": 163,
    "decimal_sign": 39,
-   "unresolved:whole_degrees": 16,
-   "unread": 366
+   "unresolved:whole_degrees": 16
   },
   "TAS": {
    "zeroed": 506,
@@ -38,11 +37,11 @@
    "unread": 39
   },
   "WA": {
-   "decimal": 1114,
-   "zeroed": 230,
+   "decimal": 1210,
+   "zeroed": 253,
    "decimal_swapped": 3,
-   "unread": 655,
-   "unresolved:3_zones_too_few_neighbours": 1,
+   "unresolved:3_zones_too_few_neighbours": 2,
+   "unread": 535,
    "decimal_sign": 2,
    "unresolved:degrees_outside_state": 2,
    "swapped:zone_from_datum": 1,
@@ -51,9 +50,9 @@
  },
  "validation": {
   "decimal/*": {
-   "n": 1756,
+   "n": 1932,
    "median_m": 2,
-   "p95_m": 100,
+   "p95_m": 85,
    "max_m": 1250214
   },
   "decimal/NT": {
@@ -69,7 +68,7 @@
    "max_m": 210
   },
   "decimal/SA": {
-   "n": 376,
+   "n": 454,
    "median_m": 3,
    "p95_m": 3,
    "max_m": 48839
@@ -81,9 +80,9 @@
    "max_m": 203
   },
   "decimal/WA": {
-   "n": 1112,
+   "n": 1210,
    "median_m": 2,
-   "p95_m": 64,
+   "p95_m": 51,
    "max_m": 1250214
   },
   "decimal_sign/*": {
@@ -117,7 +116,7 @@
    "max_m": 45534
   },
   "decimal_swapped/*": {
-   "n": 158,
+   "n": 167,
    "median_m": 3,
    "p95_m": 3,
    "max_m": 34697
@@ -129,7 +128,7 @@
    "max_m": 1
   },
   "decimal_swapped/SA": {
-   "n": 154,
+   "n": 163,
    "median_m": 3,
    "p95_m": 3,
    "max_m": 1995

@@ -4,7 +4,7 @@
     "source": "NVCL WFS + NVCLDataServices + TSG headers on NCI THREDDS (10.25914/bztg-rg43)",
     "state": "nsw",
     "stateLabel": "New South Wales",
-    "fetched": "2026-12-07T04:18:32Z"
+    "fetched": "2026-12-14T10:44:48Z"
   },
   "features": [
     {
@@ -36740,6 +36740,34 @@
         "coordinates": [
           141.4517,
           -31.9819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mount Solitary: 25BHRC004",
+        "boreholeId": "MIN_616957",
+        "boreholeLength": 198,
+        "elevation": 222.7,
+        "custodian": null,
+        "drillingMethod": "RC",
+        "drillEndDate": "2025",
+        "purpose": null,
+        "instrument": "HyLogger 3-4",
+        "drillDate": null,
+        "datasetCreated": "2026-07-27",
+        "firstSeen": "2026-12-14",
+        "scannedMetres": 199.84,
+        "project": "Mount Solitary",
+        "owner": "GSNSW",
+        "state": "NSW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.8879,
+          -32.8517
         ]
       }
     },
