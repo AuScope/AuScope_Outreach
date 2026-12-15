@@ -3,7 +3,7 @@
   "metadata": {
     "source": "AusPASS FDSN station service",
     "category": "nodal_shortperiod",
-    "fetched": "2026-12-07T20:19:44Z"
+    "fetched": "2026-12-15T02:57:39Z"
   },
   "features": [
     {
@@ -17009,6 +17009,2926 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "PB001",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 494.6,
+        "startTime": "2023-12-04T01:07:22",
+        "endTime": "2024-01-07T10:11:21.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.30536,
+          -38.30194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB002",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 604.1,
+        "startTime": "2023-12-11T03:12:18",
+        "endTime": "2024-01-10T02:27:21.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.32161,
+          -38.29299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB003",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 493.8,
+        "startTime": "2023-12-11T03:23:38",
+        "endTime": "2024-01-10T02:02:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.32273,
+          -38.30177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB004",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 530.2,
+        "startTime": "2023-12-04T02:38:46",
+        "endTime": "2024-01-08T13:00:21.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.32397,
+          -38.28508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB005",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 526.8,
+        "startTime": "2023-12-04T03:00:34",
+        "endTime": "2024-01-08T10:59:45.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.32988,
+          -38.28223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB007",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 517.6,
+        "startTime": "2023-12-11T02:31:14",
+        "endTime": "2024-01-11T03:27:13.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.32083,
+          -38.32227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB008",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 500.2,
+        "startTime": "2023-12-11T02:07:10",
+        "endTime": "2024-01-10T21:53:33.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.33012,
+          -38.32717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB009",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 562.4,
+        "startTime": "2023-12-11T01:36:30",
+        "endTime": "2024-01-11T03:07:37.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.3371,
+          -38.32005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB010",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 473.3,
+        "startTime": "2023-12-10T22:32:14",
+        "endTime": "2024-01-10T23:17:01.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.32491,
+          -38.31026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB011",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 506.4,
+        "startTime": "2023-12-11T01:11:42",
+        "endTime": "2024-01-11T00:31:41.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.33188,
+          -38.31169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB012",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 493.5,
+        "startTime": "2023-12-10T22:49:46",
+        "endTime": "2024-01-09T11:08:57.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.33169,
+          -38.30288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB013",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 534.3,
+        "startTime": "2023-12-10T23:45:14",
+        "endTime": "2024-01-10T22:34:01.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.3416,
+          -38.30569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB014",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 527.5,
+        "startTime": "2023-12-10T22:54:46",
+        "endTime": "2024-01-10T22:12:45.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34292,
+          -38.31173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB015",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 567.9,
+        "startTime": "2023-12-10T21:57:02",
+        "endTime": "2024-01-11T01:47:13.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34625,
+          -38.31464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB016",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 558.3,
+        "startTime": "2023-12-05T02:10:50",
+        "endTime": "2024-01-07T23:22:01.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.33819,
+          -38.29737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB017",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 586.5,
+        "startTime": "2023-12-05T00:15:14",
+        "endTime": "2024-01-07T23:03:13.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.33884,
+          -38.2918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB019",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 497.6,
+        "startTime": "2023-12-05T04:14:10",
+        "endTime": "2024-01-07T23:50:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.3478,
+          -38.28925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB020",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 504.0,
+        "startTime": "2023-12-05T03:04:30",
+        "endTime": "2024-01-07T23:41:17.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.3492,
+          -38.306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB021",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 524.1,
+        "startTime": "2023-12-06T00:28:46",
+        "endTime": "2023-12-30T17:19:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34834,
+          -38.29892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB022",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 486.8,
+        "startTime": "2023-12-06T00:56:46",
+        "endTime": "2024-01-08T22:49:17.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35587,
+          -38.29936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB023",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 472.8,
+        "startTime": "2023-12-05T23:35:06",
+        "endTime": "2024-01-08T21:34:17.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35986,
+          -38.3028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB024",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 524.4,
+        "startTime": "2023-12-06T03:55:10",
+        "endTime": "2024-01-09T01:03:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35536,
+          -38.3121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB025",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 438.2,
+        "startTime": "2023-12-05T22:34:38",
+        "endTime": "2024-01-08T21:55:57.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36644,
+          -38.30673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB026",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 451.3,
+        "startTime": "2023-12-06T03:21:46",
+        "endTime": "2024-01-09T00:33:45.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36926,
+          -38.31146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB027",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 418.8,
+        "startTime": "2023-12-06T22:42:10",
+        "endTime": "2024-01-08T00:37:21.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36969,
+          -38.31622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB028",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 405.6,
+        "startTime": "2023-12-06T23:09:14",
+        "endTime": "2024-01-08T00:22:01.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.37149,
+          -38.32031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB030",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 386.9,
+        "startTime": "2023-12-06T21:55:18",
+        "endTime": "2024-01-08T00:56:53.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36448,
+          -38.33988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB031",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 521.3,
+        "startTime": "2023-12-08T02:35:26",
+        "endTime": "2024-01-09T23:06:53.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34667,
+          -38.27999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB032",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 540.6,
+        "startTime": "2023-12-08T01:50:46",
+        "endTime": "2024-01-11T19:45:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34908,
+          -38.27374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB033",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 550.8,
+        "startTime": "2023-12-08T01:19:26",
+        "endTime": "2024-01-09T23:56:29.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35725,
+          -38.26795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB034",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 543.9,
+        "startTime": "2023-12-08T00:53:42",
+        "endTime": "2024-01-09T23:43:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.3556,
+          -38.27771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB035",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 555.5,
+        "startTime": "2023-12-11T22:54:38",
+        "endTime": "2024-01-11T01:49:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36501,
+          -38.27299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB036",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 484.3,
+        "startTime": "2023-12-04T23:53:02",
+        "endTime": "2024-01-09T08:14:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35849,
+          -38.28857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB037",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 459.5,
+        "startTime": "2023-12-12T00:42:46",
+        "endTime": "2024-01-11T01:25:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.3699,
+          -38.28003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB038",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 453.2,
+        "startTime": "2023-12-07T02:49:10",
+        "endTime": "2024-01-09T23:37:57.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.37036,
+          -38.28797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB040",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 450.4,
+        "startTime": "2023-12-08T01:47:42",
+        "endTime": "2024-01-09T23:56:29.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36876,
+          -38.29686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB041",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 432.2,
+        "startTime": "2023-12-12T02:00:18",
+        "endTime": "2024-01-10T01:03:29.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.37763,
+          -38.28134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB043",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 435.7,
+        "startTime": "2023-12-08T02:35:18",
+        "endTime": "2024-01-09T02:52:53.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.38394,
+          -38.28796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB044",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 450.1,
+        "startTime": "2023-12-08T00:31:06",
+        "endTime": "2024-01-10T00:27:53.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.37774,
+          -38.29269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB048",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 419.1,
+        "startTime": "2023-12-07T02:09:26",
+        "endTime": "2024-01-09T02:31:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.39391,
+          -38.29084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB050",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 414.9,
+        "startTime": "2023-12-07T22:39:26",
+        "endTime": "2024-01-09T22:09:01.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.40842,
+          -38.29421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB051",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 422.6,
+        "startTime": "2023-12-08T00:02:26",
+        "endTime": "2024-01-09T21:56:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.41787,
+          -38.30419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB052",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 409.6,
+        "startTime": "2023-12-07T23:05:58",
+        "endTime": "2024-01-09T22:29:45.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.4243,
+          -38.29191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB053",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 420.5,
+        "startTime": "2023-12-07T23:43:14",
+        "endTime": "2024-01-09T22:42:25.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.43432,
+          -38.30034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB054",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 423.7,
+        "startTime": "2023-12-12T02:31:58",
+        "endTime": "2024-01-10T01:30:33.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.40665,
+          -38.31392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PB055",
+        "network": "6P",
+        "channel": "DHZ",
+        "sensor": "IGU-16 BD3C 5s node",
+        "sampleRate": 250.0,
+        "elevation": 474.2,
+        "startTime": "2023-12-07T22:51:30",
+        "endTime": "2024-01-10T01:32:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36235,
+          -38.29346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS001",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 513.0,
+        "startTime": "2023-12-11T02:54:34",
+        "endTime": "2024-01-07T23:23:21.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.32237,
+          -38.29749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS004",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 459.1,
+        "startTime": "2023-12-05T23:16:34",
+        "endTime": "2024-01-08T22:13:21.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36307,
+          -38.30322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS006",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 522.9,
+        "startTime": "2023-12-04T03:20:10",
+        "endTime": "2024-01-11T00:11:21.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.33553,
+          -38.28085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS007",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 545.5,
+        "startTime": "2023-12-04T03:37:19",
+        "endTime": "2024-01-09T14:11:19.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.33676,
+          -38.28198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS009",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 568.6,
+        "startTime": "2023-12-04T22:49:34",
+        "endTime": "2024-01-07T22:55:57.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.33962,
+          -38.28509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS010",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 569.5,
+        "startTime": "2023-12-04T22:33:18",
+        "endTime": "2024-01-07T22:43:41.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34048,
+          -38.28607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS011",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 569.4,
+        "startTime": "2023-12-04T23:18:46",
+        "endTime": "2024-01-07T22:51:33.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.3415,
+          -38.28711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS012",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 574.5,
+        "startTime": "2023-12-04T23:30:34",
+        "endTime": "2024-01-07T22:56:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34242,
+          -38.28819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS013",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 543.5,
+        "startTime": "2023-12-05T03:21:50",
+        "endTime": "2024-01-07T23:12:13.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.33958,
+          -38.29458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS014",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 545.6,
+        "startTime": "2023-12-05T00:41:46",
+        "endTime": "2024-01-07T23:13:45.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34559,
+          -38.29118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS015",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 535.4,
+        "startTime": "2023-12-05T00:55:42",
+        "endTime": "2024-01-07T23:18:05.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34596,
+          -38.29166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS016",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 502.8,
+        "startTime": "2023-12-05T01:39:06",
+        "endTime": "2024-01-07T23:37:05.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34774,
+          -38.29338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS017",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 490.7,
+        "startTime": "2023-12-05T01:25:10",
+        "endTime": "2024-01-07T23:32:21.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34883,
+          -38.29433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS018",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 561.3,
+        "startTime": "2023-12-05T00:23:38",
+        "endTime": "2024-01-07T23:10:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34319,
+          -38.29204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS019",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 502.9,
+        "startTime": "2023-12-05T03:38:46",
+        "endTime": "2024-01-07T22:41:57.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34713,
+          -38.2847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS020",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 542.3,
+        "startTime": "2023-12-05T02:43:14",
+        "endTime": "2024-01-06T19:44:17.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34756,
+          -38.30411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS021",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 510.4,
+        "startTime": "2023-12-11T02:01:34",
+        "endTime": "2024-01-08T01:29:13.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.33106,
+          -38.32112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS022",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 532.3,
+        "startTime": "2023-12-11T01:27:30",
+        "endTime": "2024-01-06T00:10:41.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.33492,
+          -38.31844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS023",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 529.7,
+        "startTime": "2023-12-11T01:16:58",
+        "endTime": "2024-01-07T07:13:45.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.33728,
+          -38.31592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS024",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 532.5,
+        "startTime": "2023-12-11T01:06:26",
+        "endTime": "2024-01-07T22:02:25.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.33984,
+          -38.31435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS025",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 530.9,
+        "startTime": "2023-12-11T00:48:38",
+        "endTime": "2024-01-08T14:00:17.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34194,
+          -38.31258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS027",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 541.2,
+        "startTime": "2023-12-10T23:59:50",
+        "endTime": "2024-01-05T15:30:13.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34586,
+          -38.30957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS028",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 537.5,
+        "startTime": "2023-12-11T00:22:34",
+        "endTime": "2024-01-06T12:43:37.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34915,
+          -38.31046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS029",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 554.9,
+        "startTime": "2023-12-10T22:12:30",
+        "endTime": "2024-01-10T06:17:33.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34558,
+          -38.31395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS030",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 535.6,
+        "startTime": "2023-12-10T22:40:54",
+        "endTime": "2024-01-11T02:20:53.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34463,
+          -38.31246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS031",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 530.1,
+        "startTime": "2023-12-10T23:25:02",
+        "endTime": "2024-01-11T02:06:37.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34447,
+          -38.3111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS032",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 531.6,
+        "startTime": "2023-12-10T23:37:10",
+        "endTime": "2024-01-10T22:21:57.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34288,
+          -38.31007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS034",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 532.3,
+        "startTime": "2023-12-11T00:20:22",
+        "endTime": "2024-01-08T11:57:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34281,
+          -38.30915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS035",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 530.9,
+        "startTime": "2023-12-11T00:10:38",
+        "endTime": "2024-01-07T21:49:01.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34232,
+          -38.30801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS036",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 531.6,
+        "startTime": "2023-12-10T23:35:10",
+        "endTime": "2024-01-07T17:24:45.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34162,
+          -38.30737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS037",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 536.1,
+        "startTime": "2023-12-10T23:26:10",
+        "endTime": "2024-01-08T18:29:21.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34101,
+          -38.30612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS038",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 539.7,
+        "startTime": "2023-12-10T23:13:10",
+        "endTime": "2024-01-08T09:41:57.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34092,
+          -38.30529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS039",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 538.4,
+        "startTime": "2023-12-10T23:04:46",
+        "endTime": "2024-01-06T22:39:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34066,
+          -38.30436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS040",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 530.5,
+        "startTime": "2023-12-05T02:29:57",
+        "endTime": "2024-01-07T15:57:21.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.3424,
+          -38.2994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS041",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 516.2,
+        "startTime": "2023-12-11T00:58:46",
+        "endTime": "2024-01-01T09:17:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.33519,
+          -38.30845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS042",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 476.5,
+        "startTime": "2023-12-10T22:14:26",
+        "endTime": "2024-01-06T09:04:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.32878,
+          -38.30593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS043",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 515.8,
+        "startTime": "2023-12-11T01:31:46",
+        "endTime": "2024-01-06T22:10:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.32848,
+          -38.31506
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS044",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 484.7,
+        "startTime": "2023-12-06T00:09:14",
+        "endTime": "2024-01-08T22:30:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35833,
+          -38.30173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS045",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 542.5,
+        "startTime": "2023-12-05T23:56:14",
+        "endTime": "2024-01-08T23:28:13.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.3507,
+          -38.30129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS046",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 493.4,
+        "startTime": "2023-12-05T23:31:42",
+        "endTime": "2024-01-08T22:31:41.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34948,
+          -38.29625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS050",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 508.3,
+        "startTime": "2023-12-06T01:05:02",
+        "endTime": "2024-01-08T23:14:37.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35433,
+          -38.30161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS051",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 529.9,
+        "startTime": "2023-12-06T01:25:51",
+        "endTime": "2024-01-08T23:33:13.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35605,
+          -38.30298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS054",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 460.1,
+        "startTime": "2023-12-06T02:13:22",
+        "endTime": "2024-01-08T23:55:45.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35904,
+          -38.30636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS056",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 467.6,
+        "startTime": "2023-12-06T01:53:45",
+        "endTime": "2024-01-10T12:57:00.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36104,
+          -38.30901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS057",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 439.3,
+        "startTime": "2023-12-06T02:47:42",
+        "endTime": "2024-01-09T00:21:17.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36339,
+          -38.30973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS058",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 432.5,
+        "startTime": "2023-12-06T03:03:30",
+        "endTime": "2024-01-09T00:29:35.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36441,
+          -38.31126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS059",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 427.0,
+        "startTime": "2023-12-06T03:15:30",
+        "endTime": "2024-01-09T00:35:29.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36498,
+          -38.31185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS060",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 427.5,
+        "startTime": "2023-12-06T03:30:12",
+        "endTime": "2024-01-09T00:48:06.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36575,
+          -38.31381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS061",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 422.1,
+        "startTime": "2023-12-06T22:05:46",
+        "endTime": "2024-01-08T00:23:21.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36741,
+          -38.31484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS062",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 415.0,
+        "startTime": "2023-12-06T22:17:10",
+        "endTime": "2024-01-08T00:33:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36868,
+          -38.31556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS063",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 482.6,
+        "startTime": "2023-12-06T04:01:12",
+        "endTime": "2024-01-09T00:59:37.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35979,
+          -38.31194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS064",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 421.8,
+        "startTime": "2023-12-06T02:12:36",
+        "endTime": "2024-01-08T07:03:07.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.37391,
+          -38.31041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS065",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 450.9,
+        "startTime": "2023-12-06T02:53:34",
+        "endTime": "2024-01-09T00:20:45.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36755,
+          -38.30882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS066",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 448.5,
+        "startTime": "2023-12-05T22:57:18",
+        "endTime": "2024-01-08T22:06:05.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36491,
+          -38.30544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS067",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 417.6,
+        "startTime": "2023-12-06T22:54:26",
+        "endTime": "2024-01-08T00:40:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.37095,
+          -38.31637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS068",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 425.7,
+        "startTime": "2023-12-06T23:07:50",
+        "endTime": "2024-01-08T00:37:25.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.37232,
+          -38.31747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS069",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 412.8,
+        "startTime": "2023-12-06T23:23:22",
+        "endTime": "2024-01-08T00:32:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.37256,
+          -38.31892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS070",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 498.2,
+        "startTime": "2023-12-06T01:18:48",
+        "endTime": "2024-01-08T23:01:31.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35474,
+          -38.29727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS071",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 549.8,
+        "startTime": "2023-12-08T02:59:50",
+        "endTime": "2024-01-09T22:25:25.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35049,
+          -38.27822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS072",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 555.9,
+        "startTime": "2023-12-08T00:39:33",
+        "endTime": "2024-01-10T00:29:30.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35592,
+          -38.28006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS073",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 557.0,
+        "startTime": "2023-12-08T00:03:42",
+        "endTime": "2024-01-10T02:22:05.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35302,
+          -38.28621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS074",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 555.7,
+        "startTime": "2023-12-08T00:13:50",
+        "endTime": "2024-01-10T02:07:25.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35468,
+          -38.28552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS075",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 562.3,
+        "startTime": "2023-12-08T00:22:34",
+        "endTime": "2024-01-10T02:14:33.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35571,
+          -38.28457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS076",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 557.8,
+        "startTime": "2023-12-11T23:18:38",
+        "endTime": "2024-01-08T16:53:01.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.3568,
+          -38.28434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS077",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 551.5,
+        "startTime": "2023-12-11T23:31:22",
+        "endTime": "2024-01-08T09:01:45.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35748,
+          -38.28389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS078",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 519.7,
+        "startTime": "2023-12-11T23:49:22",
+        "endTime": "2024-01-08T06:35:45.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35884,
+          -38.28314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS079",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 488.7,
+        "startTime": "2023-12-12T00:02:10",
+        "endTime": "2024-01-09T08:31:45.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35978,
+          -38.28226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS080",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 511.1,
+        "startTime": "2023-12-12T01:05:02",
+        "endTime": "2024-01-08T08:21:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36045,
+          -38.28159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS081",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 523.8,
+        "startTime": "2023-12-12T01:14:06",
+        "endTime": "2024-01-07T07:58:05.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36123,
+          -38.28079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS082",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 509.6,
+        "startTime": "2023-12-12T00:01:54",
+        "endTime": "2024-01-11T02:20:17.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36202,
+          -38.28014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS083",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 512.8,
+        "startTime": "2023-12-11T23:51:46",
+        "endTime": "2024-01-11T02:10:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36276,
+          -38.27916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS084",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 502.6,
+        "startTime": "2023-12-11T23:34:22",
+        "endTime": "2024-01-07T15:21:49.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36442,
+          -38.27894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS085",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 493.4,
+        "startTime": "2023-12-11T22:20:14",
+        "endTime": "2024-01-07T19:06:37.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36531,
+          -38.27788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS086",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 516.8,
+        "startTime": "2023-12-11T22:37:22",
+        "endTime": "2024-01-08T08:32:33.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36638,
+          -38.277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS087",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 475.8,
+        "startTime": "2023-12-11T22:29:18",
+        "endTime": "2024-01-10T07:13:17.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36139,
+          -38.28307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS088",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 470.0,
+        "startTime": "2023-12-11T22:15:10",
+        "endTime": "2024-01-04T14:13:33.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.363,
+          -38.28333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS089",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 463.3,
+        "startTime": "2023-12-11T22:01:46",
+        "endTime": "2024-01-08T13:10:33.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36507,
+          -38.284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS090",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 458.7,
+        "startTime": "2023-12-07T00:40:50",
+        "endTime": "2024-01-09T02:15:13.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36696,
+          -38.28446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS091",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 454.9,
+        "startTime": "2023-12-07T00:53:50",
+        "endTime": "2024-01-04T02:11:25.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36996,
+          -38.28585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS092",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 449.7,
+        "startTime": "2023-12-07T01:07:14",
+        "endTime": "2024-01-03T10:56:01.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.37081,
+          -38.2866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS093",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 465.6,
+        "startTime": "2023-12-07T01:47:22",
+        "endTime": "2024-01-01T19:52:57.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.37491,
+          -38.28441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS094",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 474.9,
+        "startTime": "2023-12-08T01:20:03",
+        "endTime": "2024-01-09T23:50:31.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36876,
+          -38.29269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS096",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 504.7,
+        "startTime": "2023-12-07T23:50:10",
+        "endTime": "2024-01-10T01:54:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.35776,
+          -38.28698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS098",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 462.8,
+        "startTime": "2023-12-08T00:44:46",
+        "endTime": "2024-01-10T00:31:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.37485,
+          -38.29306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS099",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 450.6,
+        "startTime": "2023-12-07T02:38:38",
+        "endTime": "2024-01-02T17:39:25.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.37391,
+          -38.28848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS100",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 448.4,
+        "startTime": "2023-12-07T03:02:34",
+        "endTime": "2023-12-30T00:50:33.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.37625,
+          -38.28893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS101",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 448.7,
+        "startTime": "2023-12-07T03:16:46",
+        "endTime": "2024-01-09T23:19:09.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.3788,
+          -38.28937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS102",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 441.0,
+        "startTime": "2023-12-07T04:12:00",
+        "endTime": "2024-01-09T23:08:37.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.3812,
+          -38.29113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS103",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 436.6,
+        "startTime": "2023-12-07T03:56:06",
+        "endTime": "2024-01-09T23:03:17.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.38377,
+          -38.29118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS104",
+        "network": "6P",
+        "channel": "GPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 1000.0,
+        "elevation": 424.3,
+        "startTime": "2023-12-07T03:55:30",
+        "endTime": "2024-01-09T03:14:29.999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.38568,
+          -38.29191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS105",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 420.5,
+        "startTime": "2023-12-07T04:09:42",
+        "endTime": "2024-01-09T03:08:05.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.38799,
+          -38.29266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS106",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 421.4,
+        "startTime": "2023-12-07T04:19:06",
+        "endTime": "2024-01-09T02:56:41.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.38968,
+          -38.29299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS114",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 423.8,
+        "startTime": "2023-12-07T01:44:46",
+        "endTime": "2024-01-09T01:59:57.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.39385,
+          -38.2938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS115",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 429.3,
+        "startTime": "2023-12-07T01:31:06",
+        "endTime": "2024-01-09T02:03:53.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.39542,
+          -38.29459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS116",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 423.0,
+        "startTime": "2023-12-07T01:16:54",
+        "endTime": "2024-01-09T02:10:29.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.39762,
+          -38.29484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS117",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 429.7,
+        "startTime": "2023-12-07T00:55:38",
+        "endTime": "2024-01-09T02:16:25.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.39971,
+          -38.29507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS118",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 553.9,
+        "startTime": "2023-12-08T02:16:14",
+        "endTime": "2024-01-06T13:22:37.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.34908,
+          -38.2768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS130",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 465.8,
+        "startTime": "2023-12-08T02:50:42",
+        "endTime": "2024-01-09T02:45:05.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.3874,
+          -38.28871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS201",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 405.3,
+        "startTime": "2023-12-06T23:25:46",
+        "endTime": "2024-01-08T00:26:33.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.37284,
+          -38.32051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PS202",
+        "network": "6P",
+        "channel": "DPZ",
+        "sensor": "IGU-16HR 3C 5Hz node",
+        "sampleRate": 250.0,
+        "elevation": 479.0,
+        "startTime": "2023-12-07T22:40:02",
+        "endTime": "2024-01-10T01:37:37.996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.36088,
+          -38.29145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "SP00A",
         "network": "8A",
         "channel": "DPZ",
@@ -23751,9 +26671,9 @@
       "properties": {
         "name": "AKL01",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 75.0,
         "startTime": "2023-05-20T00:21:46",
         "endTime": "2023-06-24T12:24:58"
@@ -23771,9 +26691,9 @@
       "properties": {
         "name": "AKL02",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 70.0,
         "startTime": "2023-05-20T00:01:54",
         "endTime": "2023-06-24T18:39:26"
@@ -23791,9 +26711,9 @@
       "properties": {
         "name": "AKL03",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 98.0,
         "startTime": "2023-05-19T07:01:50",
         "endTime": "2023-06-24T05:16:14"
@@ -23811,9 +26731,9 @@
       "properties": {
         "name": "AKL04",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 56.0,
         "startTime": "2023-05-24T00:45:46",
         "endTime": "2023-06-27T02:49:46"
@@ -23831,9 +26751,9 @@
       "properties": {
         "name": "AKL05",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 102.0,
         "startTime": "2023-05-19T07:01:50",
         "endTime": "2023-06-19T02:02:34"
@@ -23851,9 +26771,9 @@
       "properties": {
         "name": "AKL06",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 34.0,
         "startTime": "2023-05-19T07:02:22",
         "endTime": "2023-06-23T23:24:46"
@@ -23871,9 +26791,9 @@
       "properties": {
         "name": "AKL07",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 197.0,
         "startTime": "2023-05-21T23:41:10",
         "endTime": "2023-06-25T17:08:22"
@@ -23891,9 +26811,9 @@
       "properties": {
         "name": "AKL08",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 163.0,
         "startTime": "2023-05-12T01:42:38",
         "endTime": "2023-06-19T23:35:26"
@@ -23911,9 +26831,9 @@
       "properties": {
         "name": "AKL09",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 43.0,
         "startTime": "2023-05-18T00:02:06",
         "endTime": "2023-06-19T21:40:00"
@@ -23931,9 +26851,9 @@
       "properties": {
         "name": "AKL10",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 130.0,
         "startTime": "2023-05-19T07:01:46",
         "endTime": "2023-06-24T15:28:10"
@@ -23951,9 +26871,9 @@
       "properties": {
         "name": "AKL11",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 88.0,
         "startTime": "2023-05-19T07:02:02",
         "endTime": "2023-06-18T22:40:26"
@@ -23971,9 +26891,9 @@
       "properties": {
         "name": "AKL12",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 69.0,
         "startTime": "2023-05-20T00:02:22",
         "endTime": "2023-06-23T09:59:58"
@@ -23991,9 +26911,9 @@
       "properties": {
         "name": "AKL13",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 90.0,
         "startTime": "2023-05-19T07:06:50",
         "endTime": "2023-06-22T02:54:50"
@@ -24011,9 +26931,9 @@
       "properties": {
         "name": "AKL14",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 231.0,
         "startTime": "2023-05-19T09:01:22",
         "endTime": "2023-06-19T08:50:10"
@@ -24031,9 +26951,9 @@
       "properties": {
         "name": "AKL16",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 48.0,
         "startTime": "2023-05-14T01:36:14",
         "endTime": "2023-06-19T03:25:50"
@@ -24051,9 +26971,9 @@
       "properties": {
         "name": "AKL17",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 115.0,
         "startTime": "2023-05-19T07:01:54",
         "endTime": "2023-06-20T00:35:26"
@@ -24071,9 +26991,9 @@
       "properties": {
         "name": "AKL18",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 88.0,
         "startTime": "2023-05-19T07:02:46",
         "endTime": "2023-06-23T01:00:22"
@@ -24091,9 +27011,9 @@
       "properties": {
         "name": "AKL19",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 103.0,
         "startTime": "2023-05-19T07:02:14",
         "endTime": "2023-06-23T22:27:02"
@@ -24111,9 +27031,9 @@
       "properties": {
         "name": "AKL20",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 51.0,
         "startTime": "2023-05-19T07:02:22",
         "endTime": "2023-06-23T00:19:10"
@@ -24131,9 +27051,9 @@
       "properties": {
         "name": "AKL21",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 60.0,
         "startTime": "2023-05-19T07:02:02",
         "endTime": "2023-06-17T01:33:14"
@@ -24151,9 +27071,9 @@
       "properties": {
         "name": "AKL22",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 42.0,
         "startTime": "2023-05-10T01:17:42",
         "endTime": "2023-06-27T15:32:46"
@@ -24171,9 +27091,9 @@
       "properties": {
         "name": "AKL23",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 73.0,
         "startTime": "2023-05-21T01:49:46",
         "endTime": "2023-06-23T02:07:22"
@@ -24191,9 +27111,9 @@
       "properties": {
         "name": "AKL24",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 77.0,
         "startTime": "2023-05-20T00:24:50",
         "endTime": "2023-06-23T21:27:14"
@@ -24211,9 +27131,9 @@
       "properties": {
         "name": "AKL25",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 45.0,
         "startTime": "2023-05-19T07:02:14",
         "endTime": "2023-06-22T00:45:26"
@@ -24231,9 +27151,9 @@
       "properties": {
         "name": "AKL26",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 77.0,
         "startTime": "2023-05-19T07:09:42",
         "endTime": "2023-06-21T18:40:54"
@@ -24251,9 +27171,9 @@
       "properties": {
         "name": "AKL27",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 92.0,
         "startTime": "2023-05-21T21:39:18",
         "endTime": "2023-06-26T06:04:06"
@@ -24271,9 +27191,9 @@
       "properties": {
         "name": "AKL28",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 101.0,
         "startTime": "2023-05-21T22:38:42",
         "endTime": "2023-06-26T13:45:54"
@@ -24291,9 +27211,9 @@
       "properties": {
         "name": "AKL29",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 16.0,
         "startTime": "2023-05-12T04:23:38",
         "endTime": "2023-06-27T01:57:58"
@@ -24311,9 +27231,9 @@
       "properties": {
         "name": "AKL30",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 21.0,
         "startTime": "2023-05-18T00:02:18",
         "endTime": "2023-06-19T20:46:18"
@@ -24331,9 +27251,9 @@
       "properties": {
         "name": "AKL31",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 45.0,
         "startTime": "2023-05-19T07:02:46",
         "endTime": "2023-06-22T22:19:34"
@@ -24351,9 +27271,9 @@
       "properties": {
         "name": "AKL32",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 270.0,
         "startTime": "2023-05-19T07:02:22",
         "endTime": "2023-06-20T21:18:22"
@@ -24371,9 +27291,9 @@
       "properties": {
         "name": "AKL33",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 99.0,
         "startTime": "2023-05-20T00:23:34",
         "endTime": "2023-06-17T03:37:58"
@@ -24391,9 +27311,9 @@
       "properties": {
         "name": "AKL34",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 55.0,
         "startTime": "2023-05-19T07:01:54",
         "endTime": "2023-06-22T20:37:06"
@@ -24411,9 +27331,9 @@
       "properties": {
         "name": "AKL35",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 113.0,
         "startTime": "2023-05-20T00:30:46",
         "endTime": "2023-06-20T22:04:22"
@@ -24431,9 +27351,9 @@
       "properties": {
         "name": "AKL36",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 29.0,
         "startTime": "2023-05-18T00:02:06",
         "endTime": "2023-06-21T02:01:18"
@@ -24451,9 +27371,9 @@
       "properties": {
         "name": "AKL37",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 85.0,
         "startTime": "2023-05-11T05:47:22",
         "endTime": "2023-06-27T00:32:58"
@@ -24471,12 +27391,12 @@
       "properties": {
         "name": "AKL38",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 41.0,
         "startTime": "2023-05-19T07:01:50",
-        "endTime": "2023-06-21T23:59:59.9"
+        "endTime": "2023-06-21T23:59:59.996"
       },
       "geometry": {
         "type": "Point",
@@ -24491,9 +27411,9 @@
       "properties": {
         "name": "AKL39",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 61.0,
         "startTime": "2023-06-06T04:44:34",
         "endTime": "2023-06-26T02:11:46"
@@ -24511,9 +27431,9 @@
       "properties": {
         "name": "AKL40",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 171.0,
         "startTime": "2023-05-19T07:01:58",
         "endTime": "2023-06-22T21:48:22"
@@ -24531,9 +27451,9 @@
       "properties": {
         "name": "AKL41",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 41.0,
         "startTime": "2023-05-19T07:20:30",
         "endTime": "2023-06-18T23:40:00"
@@ -24551,9 +27471,9 @@
       "properties": {
         "name": "AKL42",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 116.0,
         "startTime": "2023-05-13T01:45:18",
         "endTime": "2023-06-21T01:01:18"
@@ -24571,9 +27491,9 @@
       "properties": {
         "name": "AKL43",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 78.0,
         "startTime": "2023-05-20T00:01:50",
         "endTime": "2023-06-21T00:17:50"
@@ -24591,9 +27511,9 @@
       "properties": {
         "name": "AKL44",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 66.0,
         "startTime": "2023-05-12T22:19:18",
         "endTime": "2023-06-27T20:20:54"
@@ -24611,9 +27531,9 @@
       "properties": {
         "name": "AKL45",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 56.0,
         "startTime": "2023-05-18T23:16:02",
         "endTime": "2023-06-21T22:03:14"
@@ -24631,9 +27551,9 @@
       "properties": {
         "name": "AKL46",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 45.0,
         "startTime": "2023-05-20T00:03:34",
         "endTime": "2023-06-23T19:21:58"
@@ -24651,9 +27571,9 @@
       "properties": {
         "name": "AKL47",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 58.0,
         "startTime": "2023-05-11T00:23:38",
         "endTime": "2023-06-24T01:13:46"
@@ -24671,9 +27591,9 @@
       "properties": {
         "name": "AKL48",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 73.0,
         "startTime": "2023-05-20T00:02:22",
         "endTime": "2023-06-23T13:02:22"
@@ -24691,9 +27611,9 @@
       "properties": {
         "name": "AKL49",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 64.0,
         "startTime": "2023-05-20T00:02:26",
         "endTime": "2023-06-24T19:27:14"
@@ -24711,9 +27631,9 @@
       "properties": {
         "name": "AKL50",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 94.0,
         "startTime": "2023-05-19T00:22:18",
         "endTime": "2023-06-21T22:59:54"
@@ -24731,9 +27651,9 @@
       "properties": {
         "name": "AKL51",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 64.0,
         "startTime": "2023-05-19T07:01:50",
         "endTime": "2023-06-23T01:38:38"
@@ -24751,9 +27671,9 @@
       "properties": {
         "name": "AKL52",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 102.0,
         "startTime": "2023-05-11T01:54:34",
         "endTime": "2023-06-26T03:32:06"
@@ -24771,9 +27691,9 @@
       "properties": {
         "name": "AKL53",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 20.0,
         "startTime": "2023-05-20T00:04:06",
         "endTime": "2023-06-24T00:39:18"
@@ -24791,9 +27711,9 @@
       "properties": {
         "name": "AKL54",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 130.0,
         "startTime": "2023-05-19T01:15:34",
         "endTime": "2023-06-21T22:24:22"
@@ -24811,9 +27731,9 @@
       "properties": {
         "name": "AKL99",
         "network": "X5",
-        "channel": "SHZ",
+        "channel": "DHZ",
         "sensor": "DT-SOLO BD3C-5 0.2 Hz node (SP)",
-        "sampleRate": 10.0,
+        "sampleRate": 250.0,
         "elevation": 86.0,
         "startTime": "2023-05-18T07:28:02",
         "endTime": "2023-05-19T21:20:50"
