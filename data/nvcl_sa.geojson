@@ -4,7 +4,7 @@
     "source": "NVCL WFS + NVCLDataServices + TSG headers on NCI THREDDS (10.25914/bztg-rg43)",
     "state": "sa",
     "stateLabel": "South Australia",
-    "fetched": "2026-12-14T10:44:48Z"
+    "fetched": "2026-12-21T01:02:55Z"
   },
   "features": [
     {
@@ -2342,11 +2342,11 @@
         "drillingMethod": "diamond core, rotary air blast drilling",
         "drillEndDate": "1982-01-01",
         "purpose": "mineral borehole",
-        "instrument": null,
+        "instrument": "HyLogger 3-3",
         "drillDate": null,
-        "datasetCreated": null,
+        "datasetCreated": "2026-12-16",
         "firstSeen": "2026-03-26",
-        "scannedMetres": null,
+        "scannedMetres": 186.18,
         "project": null,
         "owner": null,
         "state": "SA"
@@ -22138,11 +22138,11 @@
         "drillingMethod": "diamond core, rotary hammer drilling",
         "drillEndDate": "1993-03-22",
         "purpose": "mineral borehole",
-        "instrument": null,
+        "instrument": "HyLogger 3-3",
         "drillDate": null,
-        "datasetCreated": null,
+        "datasetCreated": "2026-12-16",
         "firstSeen": "2026-03-26",
-        "scannedMetres": null,
+        "scannedMetres": 140.49,
         "project": null,
         "owner": null,
         "state": "SA"
@@ -44708,11 +44708,11 @@
         "purpose": "mineral borehole",
         "instrument": "HyLogger 3-3",
         "drillDate": null,
-        "datasetCreated": "2023-05-03",
+        "datasetCreated": "2026-12-16",
         "firstSeen": "2026-03-26",
         "scannedMetres": 217.99,
-        "project": "PACE",
-        "owner": null,
+        "project": null,
+        "owner": "Department Energy and Mining, South for Australia",
         "state": "SA"
       },
       "geometry": {
