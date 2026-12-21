@@ -1,209 +1,209 @@
 {
-  "checked": "2026-12-21T08:50:46Z",
+  "checked": "2026-12-21T18:54:40Z",
   "stations": {
+    "AUADL": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUALB": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUALC": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUANU": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
     "AUAPY": {
       "streaming": false,
-      "checkedAt": "2026-12-21T08:50:46Z"
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUAYR": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUBRM": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUBRN": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUBSH": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUBUS": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUCAR": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUCAS": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUCSH": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUDAR": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUDCS": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUDHS": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
     },
     "AUGRF": {
       "streaming": false,
-      "checkedAt": "2026-12-21T08:50:46Z"
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUHAR": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUHPC": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUJCS": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUKAL": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUKAR": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUKAT": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUKHS": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUKSC": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUKUL": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AULHS": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
     },
     "AULRC": {
       "streaming": false,
-      "checkedAt": "2026-12-21T08:50:46Z"
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUMAG": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUMAZ": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUMBR": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUMHS": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
     },
     "AUMOU": {
       "streaming": false,
-      "checkedAt": "2026-12-21T08:50:46Z"
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUMTC": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUMTS": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUNHS": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
     },
     "AUNRC": {
       "streaming": false,
-      "checkedAt": "2026-12-21T08:50:46Z"
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUOKV": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUPHS": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUPKL": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AURMK": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUROX": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AURSC": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUSMG": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUSSC": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUTAR": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUTKS": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUTOO": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUUHS": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
+    },
+    "AUWSH": {
+      "streaming": false,
+      "checkedAt": "2026-12-21T18:54:40Z"
     },
     "AUYLT": {
       "streaming": false,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUROX": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUTKS": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUBRN": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUSSC": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUMTS": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUKUL": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUHAR": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUCAS": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUMTC": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUKSC": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUBRM": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AULHS": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUKHS": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUMBR": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUJCS": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUMAG": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUWSH": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUBUS": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUMAZ": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUTOO": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUTAR": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUDHS": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUDCS": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUKAT": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUSMG": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUPHS": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUALB": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUADL": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AURSC": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUOKV": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUDAR": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUAYR": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUANU": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUCAR": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AURMK": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUALC": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUPKL": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUKAL": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUBSH": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUCSH": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUUHS": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUMHS": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUKAR": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUHPC": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
-    },
-    "AUNHS": {
-      "streaming": true,
-      "checkedAt": "2026-12-21T08:50:46Z"
+      "checkedAt": "2026-12-21T18:54:40Z"
     }
   }
 }
