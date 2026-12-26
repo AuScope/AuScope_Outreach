@@ -1,0 +1,505 @@
+{
+  "generated": "2026-12-26T12:44:46Z",
+  "window_minutes": 60,
+  "source": "EARTHSCOPE",
+  "filters": {
+    "raw": "none",
+    "local": "1 Hz high-pass",
+    "distant": "0.02-0.1 Hz band-pass",
+    "spectrogram": "spectrogram to 20 Hz"
+  },
+  "stations": {
+    "AUADL": {
+      "channel": "S1.AUADL..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 3.633
+    },
+    "AUALB": {
+      "channel": "S1.AUALB..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 6.024
+    },
+    "AUALC": {
+      "channel": "S1.AUALC..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 0.85
+    },
+    "AUANU": {
+      "channel": "S1.AUANU..HHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 14.126
+    },
+    "AUAYR": {
+      "channel": "S1.AUAYR..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 3.642
+    },
+    "AUBRM": {
+      "channel": "S1.AUBRM..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 6.112
+    },
+    "AUBRN": {
+      "channel": "S1.AUBRN..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 13.339
+    },
+    "AUBSH": {
+      "channel": "S1.AUBSH..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 4.042
+    },
+    "AUBUS": {
+      "channel": "S1.AUBUS..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 6.381
+    },
+    "AUCAR": {
+      "channel": "S1.AUCAR..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 6.198
+    },
+    "AUCAS": {
+      "channel": "S1.AUCAS..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 2.209
+    },
+    "AUCSH": {
+      "channel": "S1.AUCSH..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 4.662
+    },
+    "AUDAR": {
+      "channel": "S1.AUDAR..HHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 4.002
+    },
+    "AUDCS": {
+      "channel": "S1.AUDCS..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 3.439
+    },
+    "AUDHS": {
+      "channel": "S1.AUDHS..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 1.266
+    },
+    "AUHAR": {
+      "channel": "S1.AUHAR..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 4.272
+    },
+    "AUHPC": {
+      "channel": "S1.AUHPC..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 11.231
+    },
+    "AUJCS": {
+      "channel": "S1.AUJCS..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 7.646
+    },
+    "AUKAL": {
+      "channel": "S1.AUKAL..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 9.113
+    },
+    "AUKHS": {
+      "channel": "S1.AUKHS..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 15.962
+    },
+    "AUKSC": {
+      "channel": "S1.AUKSC..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 4.131
+    },
+    "AUKUL": {
+      "channel": "S1.AUKUL..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 19.195
+    },
+    "AULHS": {
+      "channel": "S1.AULHS..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 17.303
+    },
+    "AUMAG": {
+      "channel": "S1.AUMAG..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 2.545
+    },
+    "AUMAZ": {
+      "channel": "S1.AUMAZ..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 2.54
+    },
+    "AUMBR": {
+      "channel": "S1.AUMBR..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 2.026
+    },
+    "AUMHS": {
+      "channel": "S1.AUMHS..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 5.249
+    },
+    "AUMTS": {
+      "channel": "S1.AUMTS..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 8.814
+    },
+    "AUNHS": {
+      "channel": "S1.AUNHS..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 0.712
+    },
+    "AUOKV": {
+      "channel": "S1.AUOKV..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 2.677
+    },
+    "AUPHS": {
+      "channel": "S1.AUPHS..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 16.1
+    },
+    "AUPKL": {
+      "channel": "S1.AUPKL..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 5.322
+    },
+    "AURMK": {
+      "channel": "S1.AURMK..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 3.162
+    },
+    "AUROX": {
+      "channel": "S1.AUROX..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 6.034
+    },
+    "AURSC": {
+      "channel": "S1.AURSC..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 13.359
+    },
+    "AUSMG": {
+      "channel": "S1.AUSMG..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 3.671
+    },
+    "AUSSC": {
+      "channel": "S1.AUSSC..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 7.872
+    },
+    "AUTAR": {
+      "channel": "S1.AUTAR..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 21.602
+    },
+    "AUTKS": {
+      "channel": "S1.AUTKS..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 6.004
+    },
+    "AUUHS": {
+      "channel": "S1.AUUHS..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 6.885
+    },
+    "AUWSH": {
+      "channel": "S1.AUWSH..BHZ",
+      "variants": [
+        "raw",
+        "local",
+        "distant",
+        "spectrogram"
+      ],
+      "start": "2026-12-26T11:44:22Z",
+      "end": "2026-12-26T12:44:22Z",
+      "peak_um_s": 3.361
+    }
+  }
+}
