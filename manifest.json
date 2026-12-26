@@ -1,0 +1,2012 @@
+{
+  "generated": "2026-12-26T10:34:35Z",
+  "selection": {
+    "min_age_hours": 6,
+    "max_age_days": 30,
+    "local": {
+      "min_mag": 3.0,
+      "window_min": [
+        -5,
+        15
+      ],
+      "max_dist_km": 1500,
+      "filter": "1 Hz high-pass"
+    },
+    "tele": {
+      "min_mag": 6.5,
+      "window_min": [
+        -5,
+        60
+      ],
+      "max_dist_km": null,
+      "filter": "0.02-0.1 Hz band-pass"
+    }
+  },
+  "events": [
+    {
+      "event_id": "ga2026zfrvmv",
+      "origin": "2026-12-22T00:01:59Z",
+      "mag": 3.5,
+      "place": "Coastal, 56 km NE of Derby, WA",
+      "mode": "local",
+      "v": 14,
+      "depth": 11.0,
+      "lat": -16.903,
+      "lon": 123.957,
+      "waves": true,
+      "n_recorded": 10,
+      "n_with_data": 43,
+      "recorded_codes": [
+        "AUALC",
+        "AUBRM",
+        "AUBUS",
+        "AUDHS",
+        "AUJCS",
+        "AUKAL",
+        "AUKAT",
+        "AUMAG",
+        "AUPHS",
+        "AUUHS"
+      ],
+      "stations": [
+        {
+          "code": "AUBRM",
+          "dist_km": 217,
+          "channel": "BHZ",
+          "site": "Broome Senior High School"
+        },
+        {
+          "code": "AUDHS",
+          "dist_km": 890,
+          "channel": "BHZ",
+          "site": "Darwin High School"
+        },
+        {
+          "code": "AUKAT",
+          "dist_km": 932,
+          "channel": "BHZ",
+          "site": "Katherine High School"
+        },
+        {
+          "code": "AUALC",
+          "dist_km": 1280,
+          "channel": "BHZ",
+          "site": "St Philip's College"
+        }
+      ]
+    },
+    {
+      "event_id": "ga2026zfojxt",
+      "origin": "2026-12-21T22:18:40Z",
+      "mag": 3.2,
+      "place": "Coastal, 60 km NE of Derby, WA",
+      "mode": "local",
+      "v": 14,
+      "depth": 11.9,
+      "lat": -16.86,
+      "lon": 123.964,
+      "waves": true,
+      "n_recorded": 3,
+      "n_with_data": 43,
+      "recorded_codes": [
+        "AUBRM",
+        "AUJCS",
+        "AUKAT"
+      ],
+      "stations": [
+        {
+          "code": "AUBRM",
+          "dist_km": 221,
+          "channel": "BHZ",
+          "site": "Broome Senior High School"
+        },
+        {
+          "code": "AUKAT",
+          "dist_km": 930,
+          "channel": "BHZ",
+          "site": "Katherine High School"
+        }
+      ]
+    },
+    {
+      "event_id": "ga2026zcfagq",
+      "origin": "2026-12-20T02:38:44Z",
+      "mag": 3.1,
+      "place": "75 km NE of Warmun, WA",
+      "mode": "local",
+      "v": 14,
+      "depth": 12.3,
+      "lat": -16.515,
+      "lon": 128.679,
+      "waves": true,
+      "n_recorded": 10,
+      "n_with_data": 45,
+      "recorded_codes": [
+        "AUALC",
+        "AUCAS",
+        "AUDHS",
+        "AUHAR",
+        "AUJCS",
+        "AUKAT",
+        "AUKUL",
+        "AUMAG",
+        "AUSMG",
+        "AUTKS"
+      ],
+      "stations": [
+        {
+          "code": "AUKAT",
+          "dist_km": 449,
+          "channel": "BHZ",
+          "site": "Katherine High School"
+        },
+        {
+          "code": "AUDHS",
+          "dist_km": 509,
+          "channel": "BHZ",
+          "site": "Darwin High School"
+        },
+        {
+          "code": "AUALC",
+          "dist_km": 965,
+          "channel": "BHZ",
+          "site": "St Philip's College"
+        }
+      ]
+    },
+    {
+      "event_id": "ga2026yzhncs",
+      "origin": "2026-12-18T12:54:42Z",
+      "mag": 7.1,
+      "place": "Kuril Islands",
+      "mode": "tele",
+      "v": 14,
+      "depth": 47.8,
+      "lat": 44.002,
+      "lon": 147.523,
+      "waves": true,
+      "n_recorded": 44,
+      "n_with_data": 44,
+      "recorded_codes": [
+        "AUADL",
+        "AUALB",
+        "AUALC",
+        "AUANU",
+        "AUAYR",
+        "AUBRM",
+        "AUBRN",
+        "AUBSH",
+        "AUBUS",
+        "AUCAR",
+        "AUCAS",
+        "AUCSH",
+        "AUDAR",
+        "AUDCS",
+        "AUDHS",
+        "AUHAR",
+        "AUHPC",
+        "AUJCS",
+        "AUKAL",
+        "AUKAR",
+        "AUKAT",
+        "AUKHS",
+        "AUKSC",
+        "AUKUL",
+        "AULHS",
+        "AUMAG",
+        "AUMAZ",
+        "AUMBR",
+        "AUMHS",
+        "AUMTC",
+        "AUMTS",
+        "AUNHS",
+        "AUOKV",
+        "AUPHS",
+        "AUPKL",
+        "AURMK",
+        "AUROX",
+        "AURSC",
+        "AUSMG",
+        "AUSSC",
+        "AUTAR",
+        "AUTOO",
+        "AUUHS",
+        "AUWSH"
+      ],
+      "stations": [
+        {
+          "code": "AUNHS",
+          "dist_km": 6342,
+          "channel": "BHZ",
+          "site": "Nhulunbuy High School"
+        },
+        {
+          "code": "AUDHS",
+          "dist_km": 6500,
+          "channel": "BHZ",
+          "site": "Darwin High School"
+        },
+        {
+          "code": "AUKAT",
+          "dist_km": 6682,
+          "channel": "BHZ",
+          "site": "Katherine High School"
+        },
+        {
+          "code": "AUCSH",
+          "dist_km": 6776,
+          "channel": "BHZ",
+          "site": "Cairns State High School"
+        },
+        {
+          "code": "AUAYR",
+          "dist_km": 7070,
+          "channel": "BHZ",
+          "site": "Ayr State High School"
+        },
+        {
+          "code": "AUBRM",
+          "dist_km": 7354,
+          "channel": "BHZ",
+          "site": "Broome Senior High School"
+        },
+        {
+          "code": "AUALC",
+          "dist_km": 7654,
+          "channel": "BHZ",
+          "site": "St Philip's College"
+        },
+        {
+          "code": "AUKAR",
+          "dist_km": 7850,
+          "channel": "BHZ",
+          "site": "St Luke's College"
+        },
+        {
+          "code": "AUBSH",
+          "dist_km": 7899,
+          "channel": "BHZ",
+          "site": "Beerwah State High School"
+        },
+        {
+          "code": "AUWSH",
+          "dist_km": 7959,
+          "channel": "BHZ",
+          "site": "Wavell State High School"
+        },
+        {
+          "code": "AUTOO",
+          "dist_km": 7969,
+          "channel": "BHZ",
+          "site": "Toowoomba State High School"
+        },
+        {
+          "code": "AUOKV",
+          "dist_km": 8339,
+          "channel": "BHZ",
+          "site": "Oak Valley Anangu School"
+        },
+        {
+          "code": "AUPHS",
+          "dist_km": 8358,
+          "channel": "BHZ",
+          "site": "Peel High School"
+        },
+        {
+          "code": "AUROX",
+          "dist_km": 8361,
+          "channel": "BHZ",
+          "site": "Roxby Downs Area School"
+        },
+        {
+          "code": "AUCAR",
+          "dist_km": 8401,
+          "channel": "BHZ",
+          "site": "St Mary Star of the Sea"
+        },
+        {
+          "code": "AUDCS",
+          "dist_km": 8478,
+          "channel": "BHZ",
+          "site": "Dubbo College Senior Campus"
+        },
+        {
+          "code": "AUKHS",
+          "dist_km": 8623,
+          "channel": "BHZ",
+          "site": "Kincumber High School"
+        },
+        {
+          "code": "AUJCS",
+          "dist_km": 8632,
+          "channel": "BHZ",
+          "site": "Jamestown Community School"
+        },
+        {
+          "code": "AURMK",
+          "dist_km": 8720,
+          "channel": "BHZ",
+          "site": "Renmark High School"
+        },
+        {
+          "code": "AUKAL",
+          "dist_km": 8725,
+          "channel": "BHZ",
+          "site": "John Paul College"
+        },
+        {
+          "code": "AUCAS",
+          "dist_km": 8784,
+          "channel": "BHZ",
+          "site": "Cummins Area School"
+        },
+        {
+          "code": "AUDAR",
+          "dist_km": 8814,
+          "channel": "HHZ",
+          "site": "Daramalan College"
+        },
+        {
+          "code": "AUANU",
+          "dist_km": 8818,
+          "channel": "HHZ",
+          "site": "Australian National University"
+        },
+        {
+          "code": "AUMTS",
+          "dist_km": 8821,
+          "channel": "BHZ",
+          "site": "Mt Stromlo"
+        },
+        {
+          "code": "AUMHS",
+          "dist_km": 8826,
+          "channel": "BHZ",
+          "site": "Melrose High School"
+        },
+        {
+          "code": "AUUHS",
+          "dist_km": 8830,
+          "channel": "BHZ",
+          "site": "Ulladulla High School"
+        },
+        {
+          "code": "AUADL",
+          "dist_km": 8833,
+          "channel": "BHZ",
+          "site": "Australian Science & Mathematics School"
+        },
+        {
+          "code": "AUMBR",
+          "dist_km": 8839,
+          "channel": "BHZ",
+          "site": "Murray Bridge High School"
+        },
+        {
+          "code": "AUMAG",
+          "dist_km": 8912,
+          "channel": "BHZ",
+          "site": "Moama Anglican Grammar"
+        },
+        {
+          "code": "AUSMG",
+          "dist_km": 8943,
+          "channel": "BHZ",
+          "site": "Snowy Mountains Grammar School"
+        },
+        {
+          "code": "AUKUL",
+          "dist_km": 9031,
+          "channel": "BHZ",
+          "site": "Kulin District High School"
+        },
+        {
+          "code": "AUMAZ",
+          "dist_km": 9036,
+          "channel": "BHZ",
+          "site": "Mazenod Senior College"
+        },
+        {
+          "code": "AUMTC",
+          "dist_km": 9082,
+          "channel": "BHZ",
+          "site": "Mt Clear College/Earth Ed"
+        },
+        {
+          "code": "AUKSC",
+          "dist_km": 9118,
+          "channel": "BHZ",
+          "site": "Keysborough Secondary College"
+        },
+        {
+          "code": "AUSSC",
+          "dist_km": 9129,
+          "channel": "BHZ",
+          "site": "Sale College"
+        },
+        {
+          "code": "AUHPC",
+          "dist_km": 9145,
+          "channel": "BHZ",
+          "site": "Hawkesdale P12 School"
+        },
+        {
+          "code": "AUHAR",
+          "dist_km": 9152,
+          "channel": "BHZ",
+          "site": "St Anne's School"
+        },
+        {
+          "code": "AURSC",
+          "dist_km": 9163,
+          "channel": "BHZ",
+          "site": "Rosebud Secondary College"
+        },
+        {
+          "code": "AUBUS",
+          "dist_km": 9229,
+          "channel": "BHZ",
+          "site": "Georgiana Molloy Anglican School"
+        },
+        {
+          "code": "AUALB",
+          "dist_km": 9281,
+          "channel": "BHZ",
+          "site": "St Joseph's College"
+        },
+        {
+          "code": "AUBRN",
+          "dist_km": 9458,
+          "channel": "BHZ",
+          "site": "Burnie High School"
+        },
+        {
+          "code": "AUPKL",
+          "dist_km": 9462,
+          "channel": "BHZ",
+          "site": "Parklands High School"
+        },
+        {
+          "code": "AULHS",
+          "dist_km": 9480,
+          "channel": "BHZ",
+          "site": "Lilydale High School"
+        },
+        {
+          "code": "AUTAR",
+          "dist_km": 9668,
+          "channel": "BHZ",
+          "site": "Taroona High School"
+        }
+      ]
+    },
+    {
+      "event_id": "ga2026yyvyzn",
+      "origin": "2026-12-18T07:06:46Z",
+      "mag": 5.9,
+      "place": "Savu Sea",
+      "mode": "local",
+      "v": 14,
+      "depth": 82.4,
+      "lat": -9.613,
+      "lon": 121.338,
+      "waves": true,
+      "n_recorded": 40,
+      "n_with_data": 45,
+      "recorded_codes": [
+        "AUADL",
+        "AUALB",
+        "AUALC",
+        "AUBRM",
+        "AUBRN",
+        "AUBSH",
+        "AUBUS",
+        "AUCAR",
+        "AUCAS",
+        "AUDCS",
+        "AUDHS",
+        "AUHAR",
+        "AUHPC",
+        "AUJCS",
+        "AUKAL",
+        "AUKAR",
+        "AUKAT",
+        "AUKHS",
+        "AUKSC",
+        "AUKUL",
+        "AULHS",
+        "AUMAG",
+        "AUMAZ",
+        "AUMBR",
+        "AUMHS",
+        "AUMTC",
+        "AUMTS",
+        "AUNHS",
+        "AUOKV",
+        "AUPHS",
+        "AUPKL",
+        "AURMK",
+        "AUROX",
+        "AURSC",
+        "AUSMG",
+        "AUSSC",
+        "AUTKS",
+        "AUTOO",
+        "AUUHS",
+        "AUWSH"
+      ],
+      "stations": [
+        {
+          "code": "AUBRM",
+          "dist_km": 933,
+          "channel": "BHZ",
+          "site": "Broome Senior High School"
+        },
+        {
+          "code": "AUDHS",
+          "dist_km": 1083,
+          "channel": "BHZ",
+          "site": "Darwin High School"
+        },
+        {
+          "code": "AUKAT",
+          "dist_km": 1306,
+          "channel": "BHZ",
+          "site": "Katherine High School"
+        },
+        {
+          "code": "AUKAR",
+          "dist_km": 1330,
+          "channel": "BHZ",
+          "site": "St Luke's College"
+        }
+      ]
+    },
+    {
+      "event_id": "ga2026ynvepr",
+      "origin": "2026-12-12T07:48:51Z",
+      "mag": 3.0,
+      "place": "37 km NW of Milingimbi, NT",
+      "mode": "local",
+      "v": 14,
+      "depth": 25.6,
+      "lat": -11.92,
+      "lon": 134.628,
+      "waves": true,
+      "n_recorded": 8,
+      "n_with_data": 45,
+      "recorded_codes": [
+        "AUBSH",
+        "AUCAS",
+        "AUDCS",
+        "AUDHS",
+        "AUHAR",
+        "AUKAT",
+        "AUMTS",
+        "AUNHS"
+      ],
+      "stations": [
+        {
+          "code": "AUNHS",
+          "dist_km": 236,
+          "channel": "BHZ",
+          "site": "Nhulunbuy High School"
+        },
+        {
+          "code": "AUKAT",
+          "dist_km": 380,
+          "channel": "BHZ",
+          "site": "Katherine High School"
+        },
+        {
+          "code": "AUDHS",
+          "dist_km": 416,
+          "channel": "BHZ",
+          "site": "Darwin High School"
+        }
+      ]
+    },
+    {
+      "event_id": "ga2026ykugqy",
+      "origin": "2026-12-10T16:22:16Z",
+      "mag": 5.0,
+      "place": "Offshore Tanimbar Islands, Indonesia",
+      "mode": "local",
+      "v": 14,
+      "depth": 27.3,
+      "lat": -8.048,
+      "lon": 130.294,
+      "waves": true,
+      "n_recorded": 10,
+      "n_with_data": 50,
+      "recorded_codes": [
+        "AUALC",
+        "AUDHS",
+        "AUGRF",
+        "AUHAR",
+        "AUKAT",
+        "AUKUL",
+        "AUMBR",
+        "AUNHS",
+        "AUOKV",
+        "AUYLT"
+      ],
+      "stations": [
+        {
+          "code": "AUDHS",
+          "dist_km": 492,
+          "channel": "BHZ",
+          "site": "Darwin High School"
+        },
+        {
+          "code": "AUKAT",
+          "dist_km": 745,
+          "channel": "BHZ",
+          "site": "Katherine High School"
+        },
+        {
+          "code": "AUNHS",
+          "dist_km": 846,
+          "channel": "BHZ",
+          "site": "Nhulunbuy High School"
+        }
+      ]
+    },
+    {
+      "event_id": "ga2026ydmonk",
+      "origin": "2026-12-06T17:33:56Z",
+      "mag": 5.0,
+      "place": "Savu Sea",
+      "mode": "local",
+      "v": 14,
+      "depth": 36.4,
+      "lat": -10.385,
+      "lon": 122.522,
+      "waves": true,
+      "n_recorded": 18,
+      "n_with_data": 48,
+      "recorded_codes": [
+        "AUALC",
+        "AUBRM",
+        "AUCAR",
+        "AUDAR",
+        "AUDHS",
+        "AUGRF",
+        "AUJCS",
+        "AUKAR",
+        "AUKAT",
+        "AUKUL",
+        "AULRC",
+        "AUMAG",
+        "AUMAZ",
+        "AUNHS",
+        "AUOKV",
+        "AURMK",
+        "AUROX",
+        "AUYLT"
+      ],
+      "stations": [
+        {
+          "code": "AUBRM",
+          "dist_km": 842,
+          "channel": "BHZ",
+          "site": "Broome Senior High School"
+        },
+        {
+          "code": "AUDHS",
+          "dist_km": 934,
+          "channel": "BHZ",
+          "site": "Darwin High School"
+        },
+        {
+          "code": "AUKAT",
+          "dist_km": 1153,
+          "channel": "BHZ",
+          "site": "Katherine High School"
+        },
+        {
+          "code": "AUKAR",
+          "dist_km": 1304,
+          "channel": "BHZ",
+          "site": "St Luke's College"
+        }
+      ]
+    },
+    {
+      "event_id": "ga2026ybavvb",
+      "origin": "2026-12-05T09:43:14Z",
+      "mag": 3.2,
+      "place": "Near Kalgoorlie-Boulder, WA",
+      "mode": "local",
+      "v": 14,
+      "depth": 5.0,
+      "lat": -30.707,
+      "lon": 121.242,
+      "waves": true,
+      "n_recorded": 8,
+      "n_with_data": 48,
+      "recorded_codes": [
+        "AUADL",
+        "AUALC",
+        "AUKAL",
+        "AUKUL",
+        "AUMAG",
+        "AUMAZ",
+        "AUOKV",
+        "AUYLT"
+      ],
+      "stations": [
+        {
+          "code": "AUKAL",
+          "dist_km": 24,
+          "channel": "BHZ",
+          "site": "John Paul College"
+        },
+        {
+          "code": "AUKUL",
+          "dist_km": 365,
+          "channel": "BHZ",
+          "site": "Kulin District High School"
+        },
+        {
+          "code": "AUMAZ",
+          "dist_km": 515,
+          "channel": "BHZ",
+          "site": "Mazenod Senior College"
+        },
+        {
+          "code": "AUOKV",
+          "dist_km": 925,
+          "channel": "BHZ",
+          "site": "Oak Valley Anangu School"
+        },
+        {
+          "code": "AUYLT",
+          "dist_km": 1013,
+          "channel": "BHZ",
+          "site": "Yalata Anangu School"
+        },
+        {
+          "code": "AUALC",
+          "dist_km": 1472,
+          "channel": "BHZ",
+          "site": "St Philip's College"
+        }
+      ]
+    },
+    {
+      "event_id": "ga2026xxmlis",
+      "origin": "2026-12-03T11:32:10Z",
+      "mag": 5.3,
+      "place": "Flores Sea",
+      "mode": "local",
+      "v": 14,
+      "depth": 16.6,
+      "lat": -8.439,
+      "lon": 121.377,
+      "waves": true,
+      "n_recorded": 16,
+      "n_with_data": 48,
+      "recorded_codes": [
+        "AUALC",
+        "AUAYR",
+        "AUDHS",
+        "AUGRF",
+        "AUHAR",
+        "AUJCS",
+        "AUKAR",
+        "AUKAT",
+        "AUKUL",
+        "AUMAG",
+        "AUMAZ",
+        "AUNHS",
+        "AUOKV",
+        "AUPHS",
+        "AUROX",
+        "AUYLT"
+      ],
+      "stations": [
+        {
+          "code": "AUDHS",
+          "dist_km": 1125,
+          "channel": "BHZ",
+          "site": "Darwin High School"
+        },
+        {
+          "code": "AUKAT",
+          "dist_km": 1364,
+          "channel": "BHZ",
+          "site": "Katherine High School"
+        },
+        {
+          "code": "AUKAR",
+          "dist_km": 1454,
+          "channel": "BHZ",
+          "site": "St Luke's College"
+        }
+      ]
+    },
+    {
+      "event_id": "ga2026xwubpf",
+      "origin": "2026-12-03T02:21:26Z",
+      "mag": 5.3,
+      "place": "Offshore, 52 km NE of Seaforth, QLD, Australia",
+      "mode": "local",
+      "v": 14,
+      "depth": 10.0,
+      "lat": -20.576,
+      "lon": 149.322,
+      "waves": true,
+      "n_recorded": 30,
+      "n_with_data": 48,
+      "recorded_codes": [
+        "AUADL",
+        "AUALC",
+        "AUAYR",
+        "AUBSH",
+        "AUCSH",
+        "AUDCS",
+        "AUDHS",
+        "AUGRF",
+        "AUHPC",
+        "AUJCS",
+        "AUKAT",
+        "AUKHS",
+        "AUKSC",
+        "AULHS",
+        "AULRC",
+        "AUMHS",
+        "AUMOU",
+        "AUMTC",
+        "AUMTS",
+        "AUNHS",
+        "AUNRC",
+        "AUOKV",
+        "AUPHS",
+        "AUROX",
+        "AUSMG",
+        "AUTKS",
+        "AUTOO",
+        "AUUHS",
+        "AUWSH",
+        "AUYLT"
+      ],
+      "stations": [
+        {
+          "code": "AUAYR",
+          "dist_km": 229,
+          "channel": "BHZ",
+          "site": "Ayr State High School"
+        },
+        {
+          "code": "AUNRC",
+          "dist_km": 333,
+          "channel": "BHZ",
+          "site": "North Rockhampton State High School"
+        },
+        {
+          "code": "AUMOU",
+          "dist_km": 450,
+          "channel": "BHZ",
+          "site": "Moura State High School"
+        },
+        {
+          "code": "AUCSH",
+          "dist_km": 553,
+          "channel": "BHZ",
+          "site": "Cairns State High School"
+        },
+        {
+          "code": "AUBSH",
+          "dist_km": 791,
+          "channel": "BHZ",
+          "site": "Beerwah State High School"
+        },
+        {
+          "code": "AUTOO",
+          "dist_km": 820,
+          "channel": "BHZ",
+          "site": "Toowoomba State High School"
+        },
+        {
+          "code": "AUWSH",
+          "dist_km": 847,
+          "channel": "BHZ",
+          "site": "Wavell State High School"
+        },
+        {
+          "code": "AULRC",
+          "dist_km": 993,
+          "channel": "BHZ",
+          "site": "Lightning Ridge Central School"
+        },
+        {
+          "code": "AUPHS",
+          "dist_km": 1181,
+          "channel": "BHZ",
+          "site": "Peel High School"
+        },
+        {
+          "code": "AUDCS",
+          "dist_km": 1298,
+          "channel": "BHZ",
+          "site": "Dubbo College Senior Campus"
+        },
+        {
+          "code": "AUKHS",
+          "dist_km": 1447,
+          "channel": "BHZ",
+          "site": "Kincumber High School"
+        },
+        {
+          "code": "AUTKS",
+          "dist_km": 1478,
+          "channel": "BHZ",
+          "site": "The King's School"
+        }
+      ]
+    },
+    {
+      "event_id": "ga2026xscmuo",
+      "origin": "2026-11-30T13:36:02Z",
+      "mag": 6.8,
+      "place": "Mexico, 38 km SW of Tuxtla Guti\u00e9rrez",
+      "mode": "tele",
+      "v": 14,
+      "depth": 147.7,
+      "lat": 16.532,
+      "lon": -93.396,
+      "waves": true,
+      "n_recorded": 47,
+      "n_with_data": 48,
+      "recorded_codes": [
+        "AUADL",
+        "AUALB",
+        "AUALC",
+        "AUANU",
+        "AUAYR",
+        "AUBRM",
+        "AUBRN",
+        "AUBSH",
+        "AUBUS",
+        "AUCAR",
+        "AUCSH",
+        "AUDAR",
+        "AUDCS",
+        "AUDHS",
+        "AUGRF",
+        "AUHAR",
+        "AUHPC",
+        "AUKAL",
+        "AUKAR",
+        "AUKAT",
+        "AUKHS",
+        "AUKSC",
+        "AUKUL",
+        "AULHS",
+        "AULRC",
+        "AUMAG",
+        "AUMAZ",
+        "AUMBR",
+        "AUMHS",
+        "AUMOU",
+        "AUMTC",
+        "AUMTS",
+        "AUNHS",
+        "AUNRC",
+        "AUOKV",
+        "AUPKL",
+        "AURMK",
+        "AUROX",
+        "AURSC",
+        "AUSMG",
+        "AUSSC",
+        "AUTAR",
+        "AUTKS",
+        "AUTOO",
+        "AUUHS",
+        "AUWSH",
+        "AUYLT"
+      ],
+      "stations": [
+        {
+          "code": "AUWSH",
+          "dist_km": 13134,
+          "channel": "BHZ",
+          "site": "Wavell State High School"
+        },
+        {
+          "code": "AUBSH",
+          "dist_km": 13137,
+          "channel": "BHZ",
+          "site": "Beerwah State High School"
+        },
+        {
+          "code": "AUTOO",
+          "dist_km": 13240,
+          "channel": "BHZ",
+          "site": "Toowoomba State High School"
+        },
+        {
+          "code": "AUKHS",
+          "dist_km": 13326,
+          "channel": "BHZ",
+          "site": "Kincumber High School"
+        },
+        {
+          "code": "AUNRC",
+          "dist_km": 13340,
+          "channel": "BHZ",
+          "site": "North Rockhampton State High School"
+        },
+        {
+          "code": "AUTKS",
+          "dist_km": 13360,
+          "channel": "BHZ",
+          "site": "The King's School"
+        },
+        {
+          "code": "AUMOU",
+          "dist_km": 13410,
+          "channel": "BHZ",
+          "site": "Moura State High School"
+        },
+        {
+          "code": "AUUHS",
+          "dist_km": 13410,
+          "channel": "BHZ",
+          "site": "Ulladulla High School"
+        },
+        {
+          "code": "AUDAR",
+          "dist_km": 13531,
+          "channel": "HHZ",
+          "site": "Daramalan College"
+        },
+        {
+          "code": "AUANU",
+          "dist_km": 13533,
+          "channel": "HHZ",
+          "site": "Australian National University"
+        },
+        {
+          "code": "AUMHS",
+          "dist_km": 13535,
+          "channel": "BHZ",
+          "site": "Melrose High School"
+        },
+        {
+          "code": "AUMTS",
+          "dist_km": 13544,
+          "channel": "BHZ",
+          "site": "Mt Stromlo"
+        },
+        {
+          "code": "AUSMG",
+          "dist_km": 13574,
+          "channel": "BHZ",
+          "site": "Snowy Mountains Grammar School"
+        },
+        {
+          "code": "AUDCS",
+          "dist_km": 13583,
+          "channel": "BHZ",
+          "site": "Dubbo College Senior Campus"
+        },
+        {
+          "code": "AUAYR",
+          "dist_km": 13611,
+          "channel": "BHZ",
+          "site": "Ayr State High School"
+        },
+        {
+          "code": "AUTAR",
+          "dist_km": 13617,
+          "channel": "BHZ",
+          "site": "Taroona High School"
+        },
+        {
+          "code": "AULRC",
+          "dist_km": 13640,
+          "channel": "BHZ",
+          "site": "Lightning Ridge Central School"
+        },
+        {
+          "code": "AULHS",
+          "dist_km": 13652,
+          "channel": "BHZ",
+          "site": "Lilydale High School"
+        },
+        {
+          "code": "AUSSC",
+          "dist_km": 13697,
+          "channel": "BHZ",
+          "site": "Sale College"
+        },
+        {
+          "code": "AUCSH",
+          "dist_km": 13740,
+          "channel": "BHZ",
+          "site": "Cairns State High School"
+        },
+        {
+          "code": "AUPKL",
+          "dist_km": 13763,
+          "channel": "BHZ",
+          "site": "Parklands High School"
+        },
+        {
+          "code": "AUBRN",
+          "dist_km": 13767,
+          "channel": "BHZ",
+          "site": "Burnie High School"
+        },
+        {
+          "code": "AUGRF",
+          "dist_km": 13816,
+          "channel": "BHZ",
+          "site": "Marian Catholic College"
+        },
+        {
+          "code": "AUKSC",
+          "dist_km": 13866,
+          "channel": "BHZ",
+          "site": "Keysborough Secondary College"
+        },
+        {
+          "code": "AURSC",
+          "dist_km": 13885,
+          "channel": "BHZ",
+          "site": "Rosebud Secondary College"
+        },
+        {
+          "code": "AUMAG",
+          "dist_km": 13922,
+          "channel": "BHZ",
+          "site": "Moama Anglican Grammar"
+        },
+        {
+          "code": "AUMTC",
+          "dist_km": 13983,
+          "channel": "BHZ",
+          "site": "Mt Clear College/Earth Ed"
+        },
+        {
+          "code": "AUHPC",
+          "dist_km": 14112,
+          "channel": "BHZ",
+          "site": "Hawkesdale P12 School"
+        },
+        {
+          "code": "AURMK",
+          "dist_km": 14305,
+          "channel": "BHZ",
+          "site": "Renmark High School"
+        },
+        {
+          "code": "AUMBR",
+          "dist_km": 14424,
+          "channel": "BHZ",
+          "site": "Murray Bridge High School"
+        },
+        {
+          "code": "AUADL",
+          "dist_km": 14490,
+          "channel": "BHZ",
+          "site": "Australian Science & Mathematics School"
+        },
+        {
+          "code": "AUNHS",
+          "dist_km": 14601,
+          "channel": "BHZ",
+          "site": "Nhulunbuy High School"
+        },
+        {
+          "code": "AUROX",
+          "dist_km": 14703,
+          "channel": "BHZ",
+          "site": "Roxby Downs Area School"
+        },
+        {
+          "code": "AUALC",
+          "dist_km": 15037,
+          "channel": "BHZ",
+          "site": "St Philip's College"
+        },
+        {
+          "code": "AUKAT",
+          "dist_km": 15125,
+          "channel": "BHZ",
+          "site": "Katherine High School"
+        },
+        {
+          "code": "AUYLT",
+          "dist_km": 15168,
+          "channel": "BHZ",
+          "site": "Yalata Anangu School"
+        },
+        {
+          "code": "AUDHS",
+          "dist_km": 15241,
+          "channel": "BHZ",
+          "site": "Darwin High School"
+        },
+        {
+          "code": "AUOKV",
+          "dist_km": 15307,
+          "channel": "BHZ",
+          "site": "Oak Valley Anangu School"
+        },
+        {
+          "code": "AUKAL",
+          "dist_km": 16148,
+          "channel": "BHZ",
+          "site": "John Paul College"
+        },
+        {
+          "code": "AUBRM",
+          "dist_km": 16234,
+          "channel": "BHZ",
+          "site": "Broome Senior High School"
+        },
+        {
+          "code": "AUALB",
+          "dist_km": 16294,
+          "channel": "BHZ",
+          "site": "St Joseph's College"
+        },
+        {
+          "code": "AUKUL",
+          "dist_km": 16377,
+          "channel": "BHZ",
+          "site": "Kulin District High School"
+        },
+        {
+          "code": "AUHAR",
+          "dist_km": 16552,
+          "channel": "BHZ",
+          "site": "St Anne's School"
+        },
+        {
+          "code": "AUBUS",
+          "dist_km": 16567,
+          "channel": "BHZ",
+          "site": "Georgiana Molloy Anglican School"
+        },
+        {
+          "code": "AUMAZ",
+          "dist_km": 16589,
+          "channel": "BHZ",
+          "site": "Mazenod Senior College"
+        },
+        {
+          "code": "AUKAR",
+          "dist_km": 16802,
+          "channel": "BHZ",
+          "site": "St Luke's College"
+        },
+        {
+          "code": "AUCAR",
+          "dist_km": 17058,
+          "channel": "BHZ",
+          "site": "St Mary Star of the Sea"
+        }
+      ]
+    },
+    {
+      "event_id": "ga2026xrhoby",
+      "origin": "2026-11-30T03:07:42Z",
+      "mag": 7.5,
+      "place": "Aleutian Islands",
+      "mode": "tele",
+      "v": 14,
+      "depth": 14.2,
+      "lat": 51.842,
+      "lon": 176.931,
+      "waves": true,
+      "n_recorded": 48,
+      "n_with_data": 48,
+      "recorded_codes": [
+        "AUADL",
+        "AUALB",
+        "AUALC",
+        "AUANU",
+        "AUAYR",
+        "AUBRM",
+        "AUBRN",
+        "AUBSH",
+        "AUBUS",
+        "AUCAR",
+        "AUCSH",
+        "AUDAR",
+        "AUDCS",
+        "AUDHS",
+        "AUGRF",
+        "AUHAR",
+        "AUHPC",
+        "AUKAL",
+        "AUKAR",
+        "AUKAT",
+        "AUKHS",
+        "AUKSC",
+        "AUKUL",
+        "AULHS",
+        "AULRC",
+        "AUMAG",
+        "AUMAZ",
+        "AUMBR",
+        "AUMHS",
+        "AUMOU",
+        "AUMTC",
+        "AUMTS",
+        "AUNHS",
+        "AUNRC",
+        "AUOKV",
+        "AUPHS",
+        "AUPKL",
+        "AURMK",
+        "AUROX",
+        "AURSC",
+        "AUSMG",
+        "AUSSC",
+        "AUTAR",
+        "AUTKS",
+        "AUTOO",
+        "AUUHS",
+        "AUWSH",
+        "AUYLT"
+      ],
+      "stations": [
+        {
+          "code": "AUNHS",
+          "dist_km": 8096,
+          "channel": "BHZ",
+          "site": "Nhulunbuy High School"
+        },
+        {
+          "code": "AUCSH",
+          "dist_km": 8219,
+          "channel": "BHZ",
+          "site": "Cairns State High School"
+        },
+        {
+          "code": "AUDHS",
+          "dist_km": 8404,
+          "channel": "BHZ",
+          "site": "Darwin High School"
+        },
+        {
+          "code": "AUAYR",
+          "dist_km": 8443,
+          "channel": "BHZ",
+          "site": "Ayr State High School"
+        },
+        {
+          "code": "AUKAT",
+          "dist_km": 8534,
+          "channel": "BHZ",
+          "site": "Katherine High School"
+        },
+        {
+          "code": "AUNRC",
+          "dist_km": 8748,
+          "channel": "BHZ",
+          "site": "North Rockhampton State High School"
+        },
+        {
+          "code": "AUMOU",
+          "dist_km": 8894,
+          "channel": "BHZ",
+          "site": "Moura State High School"
+        },
+        {
+          "code": "AUBSH",
+          "dist_km": 9059,
+          "channel": "BHZ",
+          "site": "Beerwah State High School"
+        },
+        {
+          "code": "AUWSH",
+          "dist_km": 9115,
+          "channel": "BHZ",
+          "site": "Wavell State High School"
+        },
+        {
+          "code": "AUTOO",
+          "dist_km": 9158,
+          "channel": "BHZ",
+          "site": "Toowoomba State High School"
+        },
+        {
+          "code": "AUALC",
+          "dist_km": 9385,
+          "channel": "BHZ",
+          "site": "St Philip's College"
+        },
+        {
+          "code": "AUBRM",
+          "dist_km": 9387,
+          "channel": "BHZ",
+          "site": "Broome Senior High School"
+        },
+        {
+          "code": "AULRC",
+          "dist_km": 9468,
+          "channel": "BHZ",
+          "site": "Lightning Ridge Central School"
+        },
+        {
+          "code": "AUPHS",
+          "dist_km": 9566,
+          "channel": "BHZ",
+          "site": "Peel High School"
+        },
+        {
+          "code": "AUDCS",
+          "dist_km": 9748,
+          "channel": "BHZ",
+          "site": "Dubbo College Senior Campus"
+        },
+        {
+          "code": "AUKHS",
+          "dist_km": 9807,
+          "channel": "BHZ",
+          "site": "Kincumber High School"
+        },
+        {
+          "code": "AUTKS",
+          "dist_km": 9850,
+          "channel": "BHZ",
+          "site": "The King's School"
+        },
+        {
+          "code": "AUKAR",
+          "dist_km": 9948,
+          "channel": "BHZ",
+          "site": "St Luke's College"
+        },
+        {
+          "code": "AUROX",
+          "dist_km": 9959,
+          "channel": "BHZ",
+          "site": "Roxby Downs Area School"
+        },
+        {
+          "code": "AUUHS",
+          "dist_km": 10033,
+          "channel": "BHZ",
+          "site": "Ulladulla High School"
+        },
+        {
+          "code": "AUGRF",
+          "dist_km": 10038,
+          "channel": "BHZ",
+          "site": "Marian Catholic College"
+        },
+        {
+          "code": "AUDAR",
+          "dist_km": 10055,
+          "channel": "HHZ",
+          "site": "Daramalan College"
+        },
+        {
+          "code": "AUANU",
+          "dist_km": 10059,
+          "channel": "HHZ",
+          "site": "Australian National University"
+        },
+        {
+          "code": "AUMTS",
+          "dist_km": 10066,
+          "channel": "BHZ",
+          "site": "Mt Stromlo"
+        },
+        {
+          "code": "AUMHS",
+          "dist_km": 10069,
+          "channel": "BHZ",
+          "site": "Melrose High School"
+        },
+        {
+          "code": "AUOKV",
+          "dist_km": 10093,
+          "channel": "BHZ",
+          "site": "Oak Valley Anangu School"
+        },
+        {
+          "code": "AUSMG",
+          "dist_km": 10193,
+          "channel": "BHZ",
+          "site": "Snowy Mountains Grammar School"
+        },
+        {
+          "code": "AURMK",
+          "dist_km": 10193,
+          "channel": "BHZ",
+          "site": "Renmark High School"
+        },
+        {
+          "code": "AUYLT",
+          "dist_km": 10254,
+          "channel": "BHZ",
+          "site": "Yalata Anangu School"
+        },
+        {
+          "code": "AUMAG",
+          "dist_km": 10268,
+          "channel": "BHZ",
+          "site": "Moama Anglican Grammar"
+        },
+        {
+          "code": "AUMBR",
+          "dist_km": 10342,
+          "channel": "BHZ",
+          "site": "Murray Bridge High School"
+        },
+        {
+          "code": "AUADL",
+          "dist_km": 10355,
+          "channel": "BHZ",
+          "site": "Australian Science & Mathematics School"
+        },
+        {
+          "code": "AUSSC",
+          "dist_km": 10412,
+          "channel": "BHZ",
+          "site": "Sale College"
+        },
+        {
+          "code": "AUMTC",
+          "dist_km": 10452,
+          "channel": "BHZ",
+          "site": "Mt Clear College/Earth Ed"
+        },
+        {
+          "code": "AUKSC",
+          "dist_km": 10452,
+          "channel": "BHZ",
+          "site": "Keysborough Secondary College"
+        },
+        {
+          "code": "AURSC",
+          "dist_km": 10502,
+          "channel": "BHZ",
+          "site": "Rosebud Secondary College"
+        },
+        {
+          "code": "AUCAR",
+          "dist_km": 10510,
+          "channel": "BHZ",
+          "site": "St Mary Star of the Sea"
+        },
+        {
+          "code": "AUHPC",
+          "dist_km": 10551,
+          "channel": "BHZ",
+          "site": "Hawkesdale P12 School"
+        },
+        {
+          "code": "AUKAL",
+          "dist_km": 10653,
+          "channel": "BHZ",
+          "site": "John Paul College"
+        },
+        {
+          "code": "AULHS",
+          "dist_km": 10742,
+          "channel": "BHZ",
+          "site": "Lilydale High School"
+        },
+        {
+          "code": "AUBRN",
+          "dist_km": 10755,
+          "channel": "BHZ",
+          "site": "Burnie High School"
+        },
+        {
+          "code": "AUPKL",
+          "dist_km": 10759,
+          "channel": "BHZ",
+          "site": "Parklands High School"
+        },
+        {
+          "code": "AUTAR",
+          "dist_km": 10917,
+          "channel": "BHZ",
+          "site": "Taroona High School"
+        },
+        {
+          "code": "AUKUL",
+          "dist_km": 10998,
+          "channel": "BHZ",
+          "site": "Kulin District High School"
+        },
+        {
+          "code": "AUMAZ",
+          "dist_km": 11044,
+          "channel": "BHZ",
+          "site": "Mazenod Senior College"
+        },
+        {
+          "code": "AUHAR",
+          "dist_km": 11152,
+          "channel": "BHZ",
+          "site": "St Anne's School"
+        },
+        {
+          "code": "AUALB",
+          "dist_km": 11229,
+          "channel": "BHZ",
+          "site": "St Joseph's College"
+        },
+        {
+          "code": "AUBUS",
+          "dist_km": 11231,
+          "channel": "BHZ",
+          "site": "Georgiana Molloy Anglican School"
+        }
+      ]
+    },
+    {
+      "event_id": "ga2026xojtpe",
+      "origin": "2026-11-28T13:15:06Z",
+      "mag": 6.7,
+      "place": "Russia, 91 km NW of Petropavlovsk-Kamchatsky",
+      "mode": "tele",
+      "v": 14,
+      "depth": 172.8,
+      "lat": 53.751,
+      "lon": 158.002,
+      "waves": true,
+      "n_recorded": 49,
+      "n_with_data": 49,
+      "recorded_codes": [
+        "AUADL",
+        "AUALB",
+        "AUALC",
+        "AUANU",
+        "AUAYR",
+        "AUBRM",
+        "AUBRN",
+        "AUBSH",
+        "AUBUS",
+        "AUCAR",
+        "AUCSH",
+        "AUDAR",
+        "AUDCS",
+        "AUDHS",
+        "AUGRF",
+        "AUHAR",
+        "AUHPC",
+        "AUJCS",
+        "AUKAL",
+        "AUKAR",
+        "AUKAT",
+        "AUKHS",
+        "AUKSC",
+        "AUKUL",
+        "AULHS",
+        "AULRC",
+        "AUMAG",
+        "AUMAZ",
+        "AUMBR",
+        "AUMHS",
+        "AUMOU",
+        "AUMTC",
+        "AUMTS",
+        "AUNHS",
+        "AUNRC",
+        "AUOKV",
+        "AUPHS",
+        "AUPKL",
+        "AURMK",
+        "AUROX",
+        "AURSC",
+        "AUSMG",
+        "AUSSC",
+        "AUTAR",
+        "AUTKS",
+        "AUTOO",
+        "AUUHS",
+        "AUWSH",
+        "AUYLT"
+      ],
+      "stations": [
+        {
+          "code": "AUNHS",
+          "dist_km": 7603,
+          "channel": "BHZ",
+          "site": "Nhulunbuy High School"
+        },
+        {
+          "code": "AUDHS",
+          "dist_km": 7797,
+          "channel": "BHZ",
+          "site": "Darwin High School"
+        },
+        {
+          "code": "AUCSH",
+          "dist_km": 7944,
+          "channel": "BHZ",
+          "site": "Cairns State High School"
+        },
+        {
+          "code": "AUKAT",
+          "dist_km": 7970,
+          "channel": "BHZ",
+          "site": "Katherine High School"
+        },
+        {
+          "code": "AUAYR",
+          "dist_km": 8217,
+          "channel": "BHZ",
+          "site": "Ayr State High School"
+        },
+        {
+          "code": "AUNRC",
+          "dist_km": 8604,
+          "channel": "BHZ",
+          "site": "North Rockhampton State High School"
+        },
+        {
+          "code": "AUBRM",
+          "dist_km": 8674,
+          "channel": "BHZ",
+          "site": "Broome Senior High School"
+        },
+        {
+          "code": "AUMOU",
+          "dist_km": 8744,
+          "channel": "BHZ",
+          "site": "Moura State High School"
+        },
+        {
+          "code": "AUALC",
+          "dist_km": 8918,
+          "channel": "BHZ",
+          "site": "St Philip's College"
+        },
+        {
+          "code": "AUBSH",
+          "dist_km": 8977,
+          "channel": "BHZ",
+          "site": "Beerwah State High School"
+        },
+        {
+          "code": "AUWSH",
+          "dist_km": 9036,
+          "channel": "BHZ",
+          "site": "Wavell State High School"
+        },
+        {
+          "code": "AUTOO",
+          "dist_km": 9058,
+          "channel": "BHZ",
+          "site": "Toowoomba State High School"
+        },
+        {
+          "code": "AUKAR",
+          "dist_km": 9174,
+          "channel": "BHZ",
+          "site": "St Luke's College"
+        },
+        {
+          "code": "AULRC",
+          "dist_km": 9299,
+          "channel": "BHZ",
+          "site": "Lightning Ridge Central School"
+        },
+        {
+          "code": "AUPHS",
+          "dist_km": 9460,
+          "channel": "BHZ",
+          "site": "Peel High School"
+        },
+        {
+          "code": "AUROX",
+          "dist_km": 9593,
+          "channel": "BHZ",
+          "site": "Roxby Downs Area School"
+        },
+        {
+          "code": "AUDCS",
+          "dist_km": 9604,
+          "channel": "BHZ",
+          "site": "Dubbo College Senior Campus"
+        },
+        {
+          "code": "AUOKV",
+          "dist_km": 9612,
+          "channel": "BHZ",
+          "site": "Oak Valley Anangu School"
+        },
+        {
+          "code": "AUKHS",
+          "dist_km": 9719,
+          "channel": "BHZ",
+          "site": "Kincumber High School"
+        },
+        {
+          "code": "AUCAR",
+          "dist_km": 9726,
+          "channel": "BHZ",
+          "site": "St Mary Star of the Sea"
+        },
+        {
+          "code": "AUTKS",
+          "dist_km": 9757,
+          "channel": "BHZ",
+          "site": "The King's School"
+        },
+        {
+          "code": "AUYLT",
+          "dist_km": 9807,
+          "channel": "BHZ",
+          "site": "Yalata Anangu School"
+        },
+        {
+          "code": "AUJCS",
+          "dist_km": 9848,
+          "channel": "BHZ",
+          "site": "Jamestown Community School"
+        },
+        {
+          "code": "AUGRF",
+          "dist_km": 9857,
+          "channel": "BHZ",
+          "site": "Marian Catholic College"
+        },
+        {
+          "code": "AURMK",
+          "dist_km": 9917,
+          "channel": "BHZ",
+          "site": "Renmark High School"
+        },
+        {
+          "code": "AUDAR",
+          "dist_km": 9934,
+          "channel": "HHZ",
+          "site": "Daramalan College"
+        },
+        {
+          "code": "AUUHS",
+          "dist_km": 9935,
+          "channel": "BHZ",
+          "site": "Ulladulla High School"
+        },
+        {
+          "code": "AUANU",
+          "dist_km": 9937,
+          "channel": "HHZ",
+          "site": "Australian National University"
+        },
+        {
+          "code": "AUMTS",
+          "dist_km": 9942,
+          "channel": "BHZ",
+          "site": "Mt Stromlo"
+        },
+        {
+          "code": "AUMHS",
+          "dist_km": 9946,
+          "channel": "BHZ",
+          "site": "Melrose High School"
+        },
+        {
+          "code": "AUKAL",
+          "dist_km": 10034,
+          "channel": "BHZ",
+          "site": "John Paul College"
+        },
+        {
+          "code": "AUADL",
+          "dist_km": 10046,
+          "channel": "BHZ",
+          "site": "Australian Science & Mathematics School"
+        },
+        {
+          "code": "AUMBR",
+          "dist_km": 10046,
+          "channel": "BHZ",
+          "site": "Murray Bridge High School"
+        },
+        {
+          "code": "AUSMG",
+          "dist_km": 10067,
+          "channel": "BHZ",
+          "site": "Snowy Mountains Grammar School"
+        },
+        {
+          "code": "AUMAG",
+          "dist_km": 10072,
+          "channel": "BHZ",
+          "site": "Moama Anglican Grammar"
+        },
+        {
+          "code": "AUMTC",
+          "dist_km": 10249,
+          "channel": "BHZ",
+          "site": "Mt Clear College/Earth Ed"
+        },
+        {
+          "code": "AUSSC",
+          "dist_km": 10267,
+          "channel": "BHZ",
+          "site": "Sale College"
+        },
+        {
+          "code": "AUKSC",
+          "dist_km": 10273,
+          "channel": "BHZ",
+          "site": "Keysborough Secondary College"
+        },
+        {
+          "code": "AURSC",
+          "dist_km": 10320,
+          "channel": "BHZ",
+          "site": "Rosebud Secondary College"
+        },
+        {
+          "code": "AUHPC",
+          "dist_km": 10325,
+          "channel": "BHZ",
+          "site": "Hawkesdale P12 School"
+        },
+        {
+          "code": "AUKUL",
+          "dist_km": 10347,
+          "channel": "BHZ",
+          "site": "Kulin District High School"
+        },
+        {
+          "code": "AUMAZ",
+          "dist_km": 10356,
+          "channel": "BHZ",
+          "site": "Mazenod Senior College"
+        },
+        {
+          "code": "AUHAR",
+          "dist_km": 10472,
+          "channel": "BHZ",
+          "site": "St Anne's School"
+        },
+        {
+          "code": "AUBUS",
+          "dist_km": 10549,
+          "channel": "BHZ",
+          "site": "Georgiana Molloy Anglican School"
+        },
+        {
+          "code": "AUALB",
+          "dist_km": 10595,
+          "channel": "BHZ",
+          "site": "St Joseph's College"
+        },
+        {
+          "code": "AUBRN",
+          "dist_km": 10604,
+          "channel": "BHZ",
+          "site": "Burnie High School"
+        },
+        {
+          "code": "AUPKL",
+          "dist_km": 10608,
+          "channel": "BHZ",
+          "site": "Parklands High School"
+        },
+        {
+          "code": "AULHS",
+          "dist_km": 10614,
+          "channel": "BHZ",
+          "site": "Lilydale High School"
+        },
+        {
+          "code": "AUTAR",
+          "dist_km": 10800,
+          "channel": "BHZ",
+          "site": "Taroona High School"
+        }
+      ]
+    }
+  ]
+}
