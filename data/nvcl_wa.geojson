@@ -4,7 +4,7 @@
     "source": "NVCL WFS + NVCLDataServices + TSG headers on NCI THREDDS (10.25914/bztg-rg43)",
     "state": "wa",
     "stateLabel": "Western Australia",
-    "fetched": "2026-12-21T01:02:55Z"
+    "fetched": "2026-12-28T00:40:49Z"
   },
   "features": [
     {
@@ -30026,9 +30026,9 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Lockyer 1",
+        "name": "Lockyer 1_cuttings",
         "boreholeId": "Lockyer 1",
-        "boreholeLength": 13.900000000000091,
+        "boreholeLength": 162,
         "elevation": 133.4,
         "custodian": "gswa",
         "drillingMethod": "Diamond Core",
@@ -30038,7 +30038,7 @@
         "drillDate": "1998-02-03",
         "datasetCreated": "2020-04-06",
         "firstSeen": "2026-03-26",
-        "scannedMetres": 13.9,
+        "scannedMetres": 162,
         "project": "Lockyer",
         "owner": "GSWA",
         "state": "WA"
@@ -34478,9 +34478,9 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Mondarra 1_cuttings",
+        "name": "Mondarra 1",
         "boreholeId": "Mondarra 1",
-        "boreholeLength": 167.5999999999999,
+        "boreholeLength": 1023.2099999999998,
         "elevation": 78.94,
         "custodian": "gswa",
         "drillingMethod": "Diamond Core",
@@ -34490,7 +34490,7 @@
         "drillDate": "1968-11-23",
         "datasetCreated": "2020-04-06",
         "firstSeen": "2026-03-26",
-        "scannedMetres": 167.64,
+        "scannedMetres": 1023.21,
         "project": "Mondarra",
         "owner": "GSWA",
         "state": "WA"
@@ -39490,9 +39490,9 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Petrel 4",
+        "name": "Petrel 4_cuttings",
         "boreholeId": "Petrel 4",
-        "boreholeLength": 248.8499999999999,
+        "boreholeLength": 525,
         "elevation": null,
         "custodian": "gswa",
         "drillingMethod": "Diamond Core",
@@ -39502,7 +39502,7 @@
         "drillDate": "1988-08-26",
         "datasetCreated": "2022-06-19",
         "firstSeen": "2026-03-26",
-        "scannedMetres": 248.85,
+        "scannedMetres": 525,
         "project": "Petrel",
         "owner": "GSWA",
         "state": "WA"
@@ -39574,9 +39574,9 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Petrel 7",
+        "name": "Petrel 7_cuttings",
         "boreholeId": "Petrel 7",
-        "boreholeLength": 101.92000000000007,
+        "boreholeLength": 395,
         "elevation": null,
         "custodian": "gswa",
         "drillingMethod": "Diamond Core",
@@ -39586,7 +39586,7 @@
         "drillDate": "2011-10-27",
         "datasetCreated": "2022-06-19",
         "firstSeen": "2026-03-26",
-        "scannedMetres": 101.92,
+        "scannedMetres": 394.89,
         "project": "Petrel",
         "owner": "GSWA",
         "state": "WA"

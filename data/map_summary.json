@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-21T01:58:04Z",
+  "generated": "2026-12-28T02:15:27Z",
   "methodology": "merged, TSG-first; see scripts/nvcl/METHODOLOGY.md",
-  "harvest_as_of": "2026-12-21",
+  "harvest_as_of": "2026-12-28",
   "total_boreholes": 6716,
-  "total_km": 1925.5,
-  "spectra_measured": 257899516,
+  "total_km": 1927,
+  "spectra_measured": 257986316,
   "undated": 0,
   "by_state": [
     {
       "state": "CSIRO",
       "boreholes": 5,
       "km": 0.2,
-      "status": "participating",
+      "status": "carried",
       "fetched": "2026-12-21",
       "spectra_measured": 27089
     },
@@ -20,7 +20,7 @@
       "boreholes": 1322,
       "km": 291.8,
       "status": "participating",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-28",
       "spectra_measured": 37160884
     },
     {
@@ -44,7 +44,7 @@
       "boreholes": 1835,
       "km": 431.4,
       "status": "participating",
-      "fetched": "2026-12-21",
+      "fetched": "2026-12-28",
       "spectra_measured": 56670093
     },
     {
@@ -66,10 +66,10 @@
     {
       "state": "WA",
       "boreholes": 1899,
-      "km": 678.3,
+      "km": 679.9,
       "status": "participating",
-      "fetched": "2026-12-21",
-      "spectra_measured": 89528769
+      "fetched": "2026-12-28",
+      "spectra_measured": 89615569
     }
   ],
   "date_range": {
@@ -78,11 +78,12 @@
   },
   "month_sources": {
     "tsg": 3735,
-    "api": 1332,
+    "api": 1327,
     "none": 0,
-    "carried": 1649
+    "carried": 1654
   },
   "stale_states": [
+    "CSIRO",
     "NT",
     "QLD",
     "TAS",
@@ -106,7 +107,7 @@
       "QLD": 5,
       "SA": 4,
       "TAS": 41,
-      "VIC": 39
+      "VIC": 28
     }
   }
 }
